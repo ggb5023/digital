@@ -1,0 +1,173 @@
+{
+  "title": "协作架构的选择",
+  "lead": "先问每一步由谁判断，再问是否需要多个独立判断者。三条路径是可组合的设计选择，不是从低级到高级的升级路线。",
+  "foot": "对照时固定输入、可访问信息和模型，分别看质量、总成本与最慢分支。选择能满足目标的最简单结构。",
+  "rows": [
+    [
+      "objective"
+    ],
+    [
+      "program",
+      "single",
+      "team"
+    ],
+    [
+      "explicit",
+      "observations",
+      "split"
+    ],
+    [
+      "bench"
+    ]
+  ],
+  "paths": [
+    [
+      "objective",
+      "program",
+      "路径已知",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "objective",
+      "single",
+      "连续判断",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "objective",
+      "team",
+      "可分工",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "program",
+      "explicit",
+      "检查",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "single",
+      "observations",
+      "检查",
+      "read",
+      true,
+      ""
+    ],
+    [
+      "team",
+      "split",
+      "检查",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "explicit",
+      "bench",
+      "同一任务",
+      "dep",
+      true,
+      ""
+    ],
+    [
+      "observations",
+      "bench",
+      "同一预算",
+      "dep",
+      true,
+      ""
+    ],
+    [
+      "split",
+      "bench",
+      "同一尺度",
+      "dep",
+      true,
+      ""
+    ]
+  ],
+  "styles": {
+    "objective": "core",
+    "program": "call",
+    "single": "read",
+    "team": "hold",
+    "explicit": "flow",
+    "observations": "flow",
+    "split": "flow",
+    "bench": "core"
+  },
+  "nodes": {
+    "objective": {
+      "title": "划定决策边界",
+      "note": "路径可预先确定吗？",
+      "brief": "区分固定计算、依赖观察的决策和可独立探索的问题。",
+      "body": [
+        "数清必须依赖上一步完整信息的环节；单独评估拆分与汇总的开销。"
+      ]
+    },
+    "program": {
+      "title": "程序工作流",
+      "note": "Workflow",
+      "brief": "步骤可预先写明，由程序管理分支和失败。",
+      "body": [
+        "流程也可包含模型判断。关键是后续路径由显式规则决定。"
+      ]
+    },
+    "single": {
+      "title": "单个 Agent",
+      "note": "Observe → Act",
+      "brief": "观察结果会改变下一步行动，决策集中在一个循环。",
+      "body": [
+        "多个工具、线程或多次模型调用均不等于多个 Agent。"
+      ]
+    },
+    "team": {
+      "title": "多个决策者",
+      "note": "Delegate / Transfer",
+      "brief": "局部判断能独立完成时，明确谁派发、谁接收、谁验收。",
+      "body": [
+        "多个执行者可共用模型。角色名不同并不足以证明职责已隔离。"
+      ]
+    },
+    "explicit": {
+      "title": "显式步骤",
+      "note": "条件 · 失败出口",
+      "brief": "检查路径覆盖与错误传播，能否只重跑失败步骤？",
+      "body": [
+        "固定流程可并发，也可串行，调度与自治是两个维度。"
+      ]
+    },
+    "observations": {
+      "title": "反馈循环",
+      "note": "上下文 · 停止条件",
+      "brief": "比较保留完整上下文与拆分后传递摘要的代价。",
+      "body": [
+        "先建立同资源条件的单循环基线，限制步数与总时长。"
+      ]
+    },
+    "split": {
+      "title": "协作契约",
+      "note": "输入 · 权限 · 交付",
+      "brief": "部分上下文对其它执行者不可见，汇总仍需可核对证据。",
+      "body": [
+        "若各分支需要持续互相同步，重新考虑划分方式。"
+      ]
+    },
+    "bench": {
+      "title": "按同一目标验收",
+      "note": "质量 × 延迟 × 成本",
+      "brief": "比较整体完成率、错误来源、重复消耗和尾延迟。",
+      "body": [
+        "单独标出缓存命中与失败尝试。用移除协作、保持并行等对照分离影响因素。"
+      ]
+    }
+  }
+}

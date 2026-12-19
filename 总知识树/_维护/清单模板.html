@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>总知识树 · 建设清单</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:#233e50;font:15px/1.7 "Microsoft YaHei",sans-serif}main,nav{max-width:1120px;margin:auto;padding:18px 30px}header{background:white;border-bottom:1px solid #dbe4eb}nav,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav b{margin-right:auto}a{color:#076a69;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:29px;margin:12px 0}h2{font-size:18px;margin:6px 0}section,.metric{background:white;border:1px solid #dce5ed;border-radius:12px;padding:18px 22px;margin-bottom:16px}.metric{flex:1;min-width:136px}.metric strong{font-size:25px;display:block;color:#086c69}p{margin:7px 0}small,code,.muted{color:#577083;font-size:13px}button,select,input{font:inherit;border:1px solid #cbdbe4;background:white;padding:6px 10px;color:inherit;border-radius:7px;max-width:100%}button,summary,select{cursor:pointer}button:hover,.on{background:#e6f5f1;color:#006359;border-color:#81bdb3}input{flex:1;min-width:188px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(214px,1fr));gap:6px}.grid button{display:flex;justify-content:space-between;align-items:center;text-align:left;font-size:14px}.grid small{white-space:nowrap}details{border-top:1px solid #e1e9ee;padding:10px 0;overflow-wrap:anywhere}summary b{margin-right:10px}details p{margin-left:18px}em{display:inline-block;background:#eaf4f1;color:#0d6659;font:13px/1.8 inherit;padding:1px 7px;border-radius:5px;font-size:13px;font-style:normal;margin:0 10px 0 0}em.todo{background:#fcf3e5;color:#885415}em.review{background:#edf1fa;color:#375e90}.filters{padding-bottom:11px}ol{padding-left:21px;margin:8px 0}li{margin:6px 0}#count{margin:7px 0}#list{scroll-margin-top:10px}.inline{padding:1px 7px;font-size:13px;margin:3px} @media(max-width:650px){main,nav{padding:12px}.metric{padding:11px;margin-bottom:0}section{margin-top:12px;padding:14px}.row{gap:7px}}
+</style><header><nav><b>个人技术知识树　 /　维护</b><a href="index.html">打开知识树 ↗</a><a href="#list">查条目与原文</a></nav></header>
+<main><h1>知识树建设清单</h1><p class="muted">2026-12-18 · 内容接入与复核　按唯一条目计数。同一篇文章出现在多个主题时，只安排一个正文位置。</p>
+<div id="metrics" class="row"></div>
+<section><h2>本轮修订</h2><ol>
+<li>Agent、Harness 与 RAG 的直接引用已接入。补充工具分类、结构化查询的执行验收、状态图、取消与超时、别名检索和解析质量分级。</li>
+<li>Skills、MCP 已区分补充内容和资料来源。评测漏斗的公式统一在《证据流失与指标分母》，答案质量条目保留适用条件。红绿重构归 TDD。</li>
+<li>前端、安全及基础领域按已有文章归属保留入口。空目录不代表该技术在其他条目中没有涉及。原始资料按节点追溯，未对所有白板逐字转录。</li>
+</ol><p class="muted">路径按主归属统计，正文 ID 保持稳定。点击修订稿可以对照旧稿、当前文件和原始笔记。</p>
+<div class="row"><button onclick="pick('edited')">查看修订稿</button><button onclick="pick('issue')">待处理标注</button><button onclick="pick('raw')">查看原始笔记</button></div></section>
+<section><h2>一级领域 <small>　已接入 / 主归属数</small></h2><p class="muted">点击领域查看条目。主归属为零时仍保留目录，跨领域共享稿可在下方按主题检索。</p><div id="grid" class="grid"></div></section>
+<section id="list"><div class="row filters"><select id="mode" aria-label="范围"><option value="all">全部整理稿</option><option value="edited">本轮修订稿</option><option value="now">已接入</option><option value="pending">待接入</option><option value="first">当前正文关联的待接入稿</option><option value="need">前置与优先复核建议</option><option value="issue">标注与内容边界</option><option value="raw">原始笔记节点</option><option value="pdf">PDF 主题与资料</option><option value="check">导图待判读与仅挂目录</option></select><input id="q" placeholder="标题、ID、主题或原文关键词"><button onclick="pick('all')">重置</button></div><div id="count" class="muted"></div><div id="output"></div></section>
+<section><h2>如何解读原始资料</h2><div id="sources"></div><p class="muted">直接引用只认正文元数据中的原文标识。上级有引用指最近的祖先被引用，不能据此判断子节点是否已经完整整理。仅目录挂载不算正文引用。根节点、分组名和末级细节均计入原图节点数。白板按已有主题标记和原图概览盘点，未逐句转录。</p></section>
+</main><script>
+const data=@@DATA@@,A=Object.entries(data.articles),R=Object.entries(data.originals),$=x=>document.getElementById(x),mode=$('mode'),q=$('q');
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(p,t)=>'<a target="_blank" rel="noopener" href="'+p.split('/').map(encodeURIComponent).join('/')+'">'+esc(t)+' ↗</a>';
+const join=a=>a.map(esc).join('、')||'—';
+const ref=k=>'<button class="inline" data-ref="'+esc(k)+'">'+esc(k)+'</button>';
+const now=A.filter(([k,a])=>a.now).length;
+$('metrics').innerHTML=[[A.length,'整理稿'],[now,'已接入'],[A.length-now,'待接入'],[R.filter(([k])=>!k.startsWith('pdf:')).length,'思维导图节点'],[A.filter(([k,a])=>a.original.length).length,'附原文引用']].map(([n,t])=>'<div class="metric"><strong>'+n+'</strong>'+t+'</div>').join('');
+let domain='',exact='';
+for(const [i,t] of Object.entries(data.domains).sort()){
+ const b=document.createElement('button'),l=A.filter(([k,a])=>a.path.startsWith(t+'/'));b.innerHTML=esc(t)+'<small>'+l.filter(([k,a])=>a.now).length+' / '+l.length+'</small>';b.onclick=()=>pick('all',t);$('grid').append(b)
+}
+const rawMode=m=>['raw','pdf','check'].includes(m);
+function pick(m,d='',k=''){mode.value=m;domain=d;q.value='';exact=k;render();$('list').scrollIntoView()}
+function render(){
+ let m=mode.value,text=q.value.trim().toLowerCase(),raw=rawMode(m);
+ let list=(raw?R:A).filter(([k,a])=>{
+ if(exact)return k===exact;if(text&&Object.hasOwn(raw?data.originals:data.articles,text))return k===text;
+ if(domain&&!a.path?.startsWith(domain+'/'))return false;
+ if(m==='edited'&&!a.edited||m==='now'&&!a.now||m==='pending'&&a.now||m==='first'&&(!a.incoming.length||a.now)||m==='issue'&&!a.issues.length||m==='need'&&!a.need||m==='pdf'&&!k.startsWith('pdf:')||m==='check'&&(k.startsWith('pdf:')||a.ref.length||a.ancestor||a.status==='结构节点'))return false;
+ return !text||[k,JSON.stringify(a),...a.topics.map(t=>data.topics[t])].join(' ').toLowerCase().includes(text)
+ });
+ if(!raw)list.sort((a,b)=>a[1].path.localeCompare(b[1].path,'zh-CN'));
+ $('count').textContent=(domain||'全部领域')+' · '+list.length+(raw?' 个来源记录':' 篇')+'　点击条目展开';
+ $('output').innerHTML=list.map(([k,a])=>{
+ let label=raw?a.status:a.now?(a.edited?'已修订':'已接入'):'待接入',line=raw?a.file+' / '+a.branch:a.path.split('/').slice(0,-1).join(' / ');
+ let body=raw?'<p>'+link('../知识笔记/'+a.file,'打开原件')+'　'+esc(a.parents.map(x=>data.originals[x].title).join(' → '))+'</p><p>直接引用：'+(a.ref.map(ref).join('')||'无')+'</p>'+(a.ancestor?'<p>最近的被引上级：'+ref(a.ancestor)+'</p>':'')+(data.pdf[a.file]?'<p>'+esc(data.pdf[a.file])+'</p>':''):
+ '<p>'+link('../个人技术知识库/knowledge/'+k+'.md','旧稿')+'　'+(a.now?link('知识库/'+a.path,'当前正文'):'建议路径')+'　'+esc(a.path)+'</p><p>原始引用：'+(a.original.map(ref).join('')||'无直接原文标识')+'</p>'+(a.need?'<p>'+esc(a.need)+'</p>':'')+(a.issues.length?'<p>'+join(a.issues)+'</p>':'')+(a.incoming.length?'<p>已接入条目中的引用：'+a.incoming.map(ref).join('')+'</p>':'');
+ return '<details '+(exact||list.length===1?'open':'')+'><summary><em class="'+(raw?'review':a.now?'':'todo')+'">'+label+'</em><b>'+esc(a.title)+'</b><small>'+esc(line)+'</small></summary><p><code>'+esc(k)+'</code>　主题：'+join(a.topics.map(t=>data.topics[t]||t))+'</p>'+body+'</details>'
+ }).join('')||'<p>此筛选范围暂无条目。</p>'
+}
+$('output').onclick=e=>{const k=e.target.dataset.ref;if(k)pick(data.originals[k]?'raw':'all','',k)};
+mode.onchange=()=>pick(mode.value);q.oninput=()=>{exact='';render()};
+for(let file of new Set(R.map(([k,a])=>a.file))){
+ let l=R.filter(([k,a])=>a.file===file);
+ $('sources').innerHTML+='<p>'+link('../知识笔记/'+file,file)+'　'+(data.pdf[file]||['直接引用','上级有引用','仅目录挂载','待判读','结构节点'].map(t=>t+' '+l.filter(([k,a])=>a.status===t).length).join(' · '))+'</p>'
+}
+render()
+</script></html>

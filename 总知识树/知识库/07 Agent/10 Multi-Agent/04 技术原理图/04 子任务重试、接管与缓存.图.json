@@ -1,0 +1,173 @@
+{
+  "title": "子任务重试、接管与缓存",
+  "lead": "区分“同一工作再试一次”“继续同一次运行”“借用其它运行的结果”。三者各自需要不同的身份和验收条件。",
+  "foot": "选择复用路径后，仍应重新检查当前作用域和提交条件。取消请求不等于已有副作用被撤销。",
+  "rows": [
+    [
+      "identity"
+    ],
+    [
+      "retry",
+      "takeover",
+      "reuse"
+    ],
+    [
+      "attempt",
+      "complete",
+      "fresh"
+    ],
+    [
+      "commit"
+    ]
+  ],
+  "paths": [
+    [
+      "identity",
+      "retry",
+      "暂时故障",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "identity",
+      "takeover",
+      "中断",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "identity",
+      "reuse",
+      "可复用",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "retry",
+      "attempt",
+      "允许",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "takeover",
+      "complete",
+      "核对",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "reuse",
+      "fresh",
+      "检查",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "attempt",
+      "commit",
+      "本次结果",
+      "read",
+      true,
+      ""
+    ],
+    [
+      "complete",
+      "commit",
+      "完成凭证",
+      "read",
+      true,
+      ""
+    ],
+    [
+      "fresh",
+      "commit",
+      "可用材料",
+      "read",
+      true,
+      ""
+    ]
+  ],
+  "styles": {
+    "identity": "core",
+    "retry": "hold",
+    "takeover": "call",
+    "reuse": "call",
+    "attempt": "flow",
+    "complete": "flow",
+    "fresh": "flow",
+    "commit": "read"
+  },
+  "nodes": {
+    "identity": {
+      "title": "先确认工作身份",
+      "note": "逻辑任务 ≠ 实际尝试",
+      "brief": "按任务、输入版本和执行范围辨别重复工作。",
+      "body": [
+        "一次请求可触发多次尝试。只用显示名称做键可能误复用。"
+      ]
+    },
+    "retry": {
+      "title": "局部重试",
+      "note": "同一逻辑任务",
+      "brief": "先判定故障是否暂时、结果是否确定、预算是否允许。",
+      "body": [
+        "上一尝试可能仍在运行，不能默认外部操作没有生效。"
+      ]
+    },
+    "takeover": {
+      "title": "中断接管",
+      "note": "同一次运行",
+      "brief": "检查执行权和已保存进度，标出未完成尝试。",
+      "body": [
+        "区分进度快照与可验收结果；没有完成凭证不代表没有执行。"
+      ]
+    },
+    "reuse": {
+      "title": "缓存复用",
+      "note": "其它运行的材料",
+      "brief": "查作用域、来源版本与有效期。",
+      "body": [
+        "只缓存可重用部分，确认新输入没有改变结果含义。"
+      ]
+    },
+    "attempt": {
+      "title": "新建尝试",
+      "note": "Attempt ID",
+      "brief": "沿用逻辑身份、独立记录本次尝试。",
+      "body": [
+        "接受前核对原尝试是否已交付，防止重复计入。"
+      ]
+    },
+    "complete": {
+      "title": "按完成记录恢复",
+      "note": "Resume",
+      "brief": "只复用满足契约的结果，剩余工作重新排队。",
+      "body": [
+        "区分失去执行权和任务自身失败。"
+      ]
+    },
+    "fresh": {
+      "title": "标注来源与年龄",
+      "note": "Freshness",
+      "brief": "命中则标注复用，过期或无权则回到正常执行。",
+      "body": [
+        "不能将旧令牌用量当成本轮新增消耗。"
+      ]
+    },
+    "commit": {
+      "title": "决定接受还是丢弃",
+      "note": "Commit gate",
+      "brief": "核对是否仍可提交、是否过期、是否已经接受过。",
+      "body": [
+        "持久化、纳入汇总和发出通知必须分别验证。"
+      ]
+    }
+  }
+}

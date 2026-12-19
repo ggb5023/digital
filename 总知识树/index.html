@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人技术知识树</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <span id="logo"></span><h1>个人技术知识树</h1>
+  <div id="trail"></div>
+  <div class="space"></div><a href="原始笔记逐分支审查.html" style="color:#17665d;font-size:13px;white-space:nowrap">笔记审查</a>
+  <a href="#" id="homeLink" hidden>← 总树</a>
+  <button id="reset" title="恢复默认展开层级和视野">恢复默认</button>
+</header>
+<main>
+ <div id="surface" aria-label="知识树画布">
+  <div id="world"><svg id="wires" aria-hidden="true"></svg><div id="nodes"></div></div>
+ </div>
+ <div id="dock">
+  <div id="tools">
+   <button id="minus" aria-label="缩小" title="缩小"></button>
+   <button id="scale" title="原始比例">100%</button>
+   <button id="plus" aria-label="放大" title="放大"></button>
+   <i></i><button id="fit" title="适应全景">全景</button>
+  </div>
+  <span id="hint">点击标题阅读　·　点击 ＋ 展开</span>
+ </div>
+</main>
+<aside id="reader" hidden>
+ <div class="grip"></div>
+ <div class="rhead"><span id="type"></span><div class="space"></div>
+ <button id="wide" aria-label="放大阅读" title="放大阅读"></button>
+ <button id="close" aria-label="关闭阅读" title="关闭阅读 (Esc)"></button></div>
+ <article></article>
+</aside>
+</body></html>

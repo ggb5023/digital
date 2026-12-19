@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>原始笔记 · 逐分支审查</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:#223950;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}main,nav{max-width:1150px;margin:auto;padding:16px 22px}nav,.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav b{margin-right:auto}header{background:white;border-bottom:1px solid #dde6eb}a{color:#00695d;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:25px;margin:6px 0}p{margin:6px 0 10px}button,select,input{font:inherit;color:inherit;border:1px solid #d4dfe7;border-radius:7px;background:#fff;padding:6px 10px;max-width:100%}button,summary,select{cursor:pointer}input{flex:1;min-width:155px}.on,button:hover{color:#07665b;background:#e6f5ef}#bar{position:sticky;top:0;background:#f6f8fb;padding:10px 0;z-index:2}section,.panel{background:white;border:1px solid #dae4eb;border-radius:10px;padding:14px;margin:10px 0}.item{margin-left:calc(var(--d)*18px);border-left:1px solid #c9d9e5;padding-left:10px;overflow-wrap:anywhere}.title{border:0;padding:6px 8px;text-align:left;flex:1;min-width:120px}.title:first-child{font-weight:600}.item .line{border-bottom:1px solid #e6edf3;gap:4px}.toggle{padding:0;width:23px;height:23px;font-size:14px}.tag{font-size:12px;padding:2px 6px;border-radius:4px;background:#edf2f7;color:#627287}i{font-style:normal}.t已覆盖{color:#056859;background:#e3f5ee}.t认知修正{color:#7041ae;background:#f4edfc}.t部分覆盖,.t遗漏{background:#fff3dc;color:#92550f}.evidence{padding:10px;border-left:3px solid #459d95;background:#f1faf8}small,#count{color:#5c7287}#stats button{font-size:14px;padding:5px 8px}.book{font-size:13px}.panel a{margin-left:7px}
+@media(max-width:700px){.item{margin-left:calc(var(--d)*5px);padding-left:2px}main,nav{padding:10px}.item .line{align-items:flex-start}.book{width:100%;padding-left:25px}#bar{position:static}}</style>
+<header><nav><b>个人技术知识树　/　审查</b><a href="index.html">总树 ↗</a><a href="建设清单.html">建设清单 ↗</a></nav></header><main><h1>逐分支对照</h1>
+<p>保留两份原始思维导图的完整层级。点击标题查看判断依据，点 ＋ 逐层展开，点击正文回到知识树。状态针对当前节点，父主题已有正文不代表所有子项已覆盖。</p>
+<details class="panel"><summary>范围、判定口径与四份 PDF</summary>
+<p>在首轮分支对照基础上，复核上轮部分覆盖项及相邻易错点。复核顺序按原笔记主题，允许指向其他领域的正文。已覆盖指主要含义有对应解释；部分覆盖指条件、例外或细分做法仍未讲全；遗漏指补充前未明确写入；认知修正保留原句；暂缓建设用于缩写、版本或部署条件待核的内容。目录、空项不参与覆盖判断。未列入本轮的条目沿用首轮判定。正文以通用机制为主，产品版本与原词不清的内容单独保留。</p>
+<p>PDF 另按白板主题核对，不计入思维导图节点。<a href="../知识笔记/harness.pdf">Harness 原件</a> 的 15 个索引主题已有对应引用，首轮补充了 <a href="index.html#article:runtime">模型降级与校验</a>。<a href="../知识笔记/python.pdf">Python 资料</a>暂缓系统扩写。<a href="../知识笔记/whiteboard_exported_image%20(1).pdf">后端交接白板</a>和<a href="../知识笔记/whiteboard_exported_image%20(2).pdf">表关系白板</a>作原始设计参考，未逐字段转写。</p></details>
+<div class="panel" id="report"></div>
+<details class="panel"><summary id="added"></summary><div id="updates"></div></details>
+<div class="line" id="stats"></div><div id="bar"><div class="line"><select id="phase" aria-label="复核范围"></select><select id="branch" aria-label="原始分支"></select><input id="q" type="search" placeholder="原文、文章名、知识 ID"><button id="expand">全部展开</button><button id="reset">重置</button></div><small id="count"></small></div>
+<section id="tree"></section></main><script>
+const {rows,added}=@@JSON@@,$=k=>document.getElementById(k),q=$('q'),b=$('branch'),openSet=new Set(),detail=new Set();
+const make=(h,t,s,c='')=>{const e=document.createElement(t);e.textContent=s;e.className=c;h.append(e);return e};
+function book(h,k,s,chapter){const a=make(h,'a',s+' ↗','book');a.href='index.html#article:'+encodeURIComponent(k)+(chapter?'?chapter='+encodeURIComponent(chapter):'');a.target='_blank';a.rel='noopener'}
+$('added').textContent='两轮共补入 '+added.length+' 个小节 · 展开查看';
+for(const u of added){let x=make($('updates'),'p',u.chapter);book(x,u.k,u.name,u.chapter)}
+b.add(new Option('全部原始分支',''));
+rows.forEach((r,i)=>{if(r.depth<2)b.add(new Option((r.depth?'　':'')+r.name,i))});
+let mode='全部';
+const phase=$('phase'), stages=['Agent','Harness','RAG','评测'];
+const prev=rows.filter(r=>r.first==='部分覆盖');
+phase.add(new Option('所有范围',''));
+phase.add(new Option('上轮部分覆盖','上轮'));
+for(const s of stages)phase.add(new Option(s+' 复核',s));
+const inScope=r=>!phase.value||(phase.value==='上轮'?r.first==='部分覆盖':r.review===phase.value);
+make($('report'),'b','上轮部分覆盖 '+prev.length+' 项 · 本次复核');
+for(const s of stages){
+ const list=prev.filter(r=>r.review===s);
+ const label=['已覆盖','认知修正','部分覆盖'].map(k=>k+' '+list.filter(r=>r.status===k).length).join('　');
+ make($('report'),'p',s+'　'+list.length+' 项　｜　'+label)
+}
+make($('report'),'small','此外也检查了相邻的易错节点。筛选“部分覆盖”查看全部剩余疑点；点击原文标题可查看判定变化。');
+phase.onchange=filter;
+const filters=['全部','已覆盖','部分覆盖','遗漏','认知修正','暂缓建设','目录或空项'];
+function matches(r,s){return s==='全部'||(s==='遗漏'?r.prior==='遗漏'||r.status==='遗漏':r.status===s)}
+for(const s of filters){const bt=make($('stats'),'button',(s==='遗漏'?'曾遗漏':s)+' '+rows.filter(r=>matches(r,s)).length);bt.onclick=()=>{mode=s;openSet.clear();render()}}
+function render(){
+ [...$('stats').children].forEach((x,i)=>{x.classList.toggle('on',filters[i]===mode);x.textContent=(filters[i]==='遗漏'?'曾遗漏':filters[i])+' '+rows.filter(r=>inScope(r)&&matches(r,filters[i])).length});
+ const term=q.value.toLowerCase().trim(),out=$('tree'),show=new Set(),hit=new Set();
+ out.replaceChildren();
+ rows.forEach((r,i)=>{if(!inScope(r))return; if(b.value!==''&&i!==+b.value&&!r.parents.includes(+b.value))return;
+ if(!matches(r,mode)||term&&![r.id,r.name,r.k,r.book,r.why,r.chapter].join(' ').toLowerCase().includes(term))return;
+ hit.add(i);show.add(i);r.parents.forEach(p=>show.add(p))});
+ let printed=0;
+ rows.forEach((r,i)=>{if(!show.has(i)||r.parents.some(p=>!openSet.has(p)))return;
+ printed++;const h=make(out,'div','','item');h.style.setProperty('--d',r.depth);
+ const row=make(h,'div','','line');
+ if(r.count&&show.has(i+1)){const t=make(row,'button',openSet.has(i)?'−':'+','toggle');t.onclick=()=>{openSet.has(i)?openSet.delete(i):openSet.add(i);render()}}
+ const label=make(row,'button',r.name,'title');if(r.depth<2)label.style.fontWeight='bold';
+ label.onclick=()=>{if(!r.k&&r.count){openSet.has(i)?openSet.delete(i):openSet.add(i)}else{detail.has(i)?detail.delete(i):detail.add(i)}render()};
+ if(r.prior)make(row,'i','遗漏已补','tag');make(row,'i',r.status,'tag t'+r.status);
+ if(r.k)book(row,r.k,r.book,r.chapter);
+ if(detail.has(i)){const v=make(h,'div','','evidence');make(v,'small',r.parents.map(j=>rows[j].name).join(' / '));if(r.review)make(v,'p',r.review+' 复核　'+r.first+' → '+r.status);make(v,'p',r.why);if(r.chapter)make(v,'p','对应章节 · '+r.chapter);make(v,'small',r.id)}
+ });
+ $('count').textContent='匹配 '+hit.size+' 项 · 含路径显示 '+printed+' 项　｜　“曾遗漏”与当前状态交叉计数';
+}
+function filter(){openSet.clear();rows.forEach((r,i)=>{if(!r.depth||phase.value||q.value||mode!=='全部'||b.value!=='')openSet.add(i)});render()}
+for(const [i,x] of [...$('stats').children].entries())x.onclick=()=>{mode=filters[i];filter()};
+q.oninput=filter;b.onchange=filter;$('expand').onclick=()=>{rows.forEach((r,i)=>openSet.add(i));render()};
+$('reset').onclick=()=>{phase.value='';b.value='';q.value='';mode='全部';detail.clear();filter()};filter();
+</script></html>

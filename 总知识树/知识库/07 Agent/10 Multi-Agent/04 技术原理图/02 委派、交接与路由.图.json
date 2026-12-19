@@ -1,0 +1,193 @@
+{
+  "title": "委派、交接与路由",
+  "lead": "读每一列时跟踪下一轮输入交给谁。三种控制关系可以共存；并行只是调度选择，不是第四种控制关系。",
+  "foot": "比较框架时分开看消息、状态和管理职责。",
+  "rows": [
+    [
+      "who"
+    ],
+    [
+      "router",
+      "supervisor",
+      "transfer"
+    ],
+    [
+      "handler",
+      "worker",
+      "active"
+    ],
+    [
+      "reply",
+      "owner",
+      "next"
+    ]
+  ],
+  "paths": [
+    [
+      "who",
+      "router",
+      "单次选择",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "who",
+      "supervisor",
+      "保留",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "who",
+      "transfer",
+      "转移",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "router",
+      "handler",
+      "送达",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "supervisor",
+      "worker",
+      "派发",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "transfer",
+      "active",
+      "切换",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "handler",
+      "reply",
+      "返回",
+      "read",
+      true,
+      ""
+    ],
+    [
+      "worker",
+      "owner",
+      "交回",
+      "event",
+      true,
+      ""
+    ],
+    [
+      "active",
+      "next",
+      "后续输入",
+      "read",
+      true,
+      ""
+    ]
+  ],
+  "styles": {
+    "who": "core",
+    "router": "call",
+    "supervisor": "core",
+    "transfer": "hold",
+    "handler": "flow",
+    "worker": "flow",
+    "active": "flow",
+    "reply": "read",
+    "owner": "read",
+    "next": "read"
+  },
+  "nodes": {
+    "who": {
+      "title": "谁拥有下一步控制权？",
+      "note": "Control flow",
+      "brief": "先区分选择一次执行目标、派发工作和转移对话控制。",
+      "body": [
+        "将信息流与控制流分开画。能看到消息不表示能决定下一步。"
+      ]
+    },
+    "router": {
+      "title": "路由",
+      "note": "Router",
+      "brief": "按当前输入选出一个或多个执行目标。",
+      "body": [
+        "路由可由程序或模型决定。一次选择并不承诺后续输入仍由它处理。"
+      ]
+    },
+    "supervisor": {
+      "title": "委派",
+      "note": "Supervisor",
+      "brief": "协调者保留控制权，下发局部任务。",
+      "body": [
+        "工作者可为程序或子 Agent。多层委派应重新分配可用预算。"
+      ]
+    },
+    "transfer": {
+      "title": "交接",
+      "note": "Handoff",
+      "brief": "显式改变活动执行者或当前阶段。",
+      "body": [
+        "检查交接前置条件、历史过滤和允许的下一阶段。"
+      ]
+    },
+    "handler": {
+      "title": "处理当前输入",
+      "note": "选择处理路径",
+      "brief": "执行者只负责本次请求，可由外层再聚合。",
+      "body": [
+        "并行路由需要定义完成阈值与缺失输出的处理方式。"
+      ]
+    },
+    "worker": {
+      "title": "独立完成局部工作",
+      "note": "Worker",
+      "brief": "接收最小上下文，交回结论、证据与缺口。",
+      "body": [
+        "分支之间是否并行取决于输入依赖，不取决于派发方是否使用模型。"
+      ]
+    },
+    "active": {
+      "title": "更新活动状态",
+      "note": "Active agent / step",
+      "brief": "下一轮按更新后的状态选择指令、工具和历史。",
+      "body": [
+        "可切换独立执行者，也可在同一循环内切换处理阶段。"
+      ]
+    },
+    "reply": {
+      "title": "本次响应",
+      "note": "下次可重新路由",
+      "brief": "返回处理结果，不隐含长期归属。",
+      "body": [
+        "检验错误路由是否有纠正或回退路径。"
+      ]
+    },
+    "owner": {
+      "title": "上层验收",
+      "note": "Return to caller",
+      "brief": "原协调者决定继续派发、追问还是交付。",
+      "body": [
+        "多份结果都需要独立的验收标准，不能直接把数量当可信度。"
+      ]
+    },
+    "next": {
+      "title": "新状态生效",
+      "note": "Continue / Handoff",
+      "brief": "后续输入归当前处理者，直到明确退出或再交接。",
+      "body": [
+        "限制来回转移次数，保留负责收尾的一方。"
+      ]
+    }
+  }
+}

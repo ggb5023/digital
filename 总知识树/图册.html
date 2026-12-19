@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技术原理图册</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body class="album">
+<header><span id="logo"></span><h1>技术原理图册</h1><div id="trail"></div><div class="space"></div>
+<a id="home" href="index.html">知识树</a></header>
+<main>
+ <div class="bar"><select id="sheets" aria-label="选择原理图"></select><p id="lead"></p></div>
+ <div id="surface" aria-label="原理图画布">
+  <div id="world"><svg id="wires" aria-hidden="true"></svg><div id="nodes"></div></div>
+ </div>
+ <div id="dock"><div id="tools">
+  <button id="minus" aria-label="缩小"></button><button id="scale" title="原始比例">100%</button>
+  <button id="plus" aria-label="放大"></button>
+  <i></i><button id="fit">全景</button>
+ </div><span id="hint"></span></div>
+</main>
+</body></html>

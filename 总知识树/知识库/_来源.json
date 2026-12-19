@@ -1,0 +1,1202 @@
+{
+ "asgi": [
+  "官方文档",
+  "ASGI · HTTP 与 WebSocket 消息",
+  "https://raw.githubusercontent.com/django/asgiref/main/specs/www.rst"
+ ],
+ "asgilife": [
+  "官方文档",
+  "ASGI · 生命周期协议",
+  "https://raw.githubusercontent.com/django/asgiref/main/specs/lifespan.rst"
+ ],
+ "pyasync": [
+  "官方文档",
+  "Python 3.13 · 协程、任务与取消",
+  "https://docs.python.org/3.13/library/asyncio-task.html"
+ ],
+ "pyctx": [
+  "官方文档",
+  "Python 3.13 · 资源上下文管理",
+  "https://docs.python.org/3.13/library/contextlib.html"
+ ],
+ "fastdep": [
+  "官方文档",
+  "FastAPI · 依赖与资源清理",
+  "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/dependencies/dependencies-with-yield.md"
+ ],
+ "fastasync": [
+  "官方文档",
+  "FastAPI · 异步与并发",
+  "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/async.md"
+ ],
+ "mvc": [
+  "官方文档",
+  "Spring Framework · DispatcherServlet",
+  "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet.html"
+ ],
+ "mvcflow": [
+  "官方文档",
+  "Spring Framework · 请求处理流程",
+  "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet/sequence.html"
+ ],
+ "mvcerr": [
+  "官方文档",
+  "Spring Framework · 异常解析",
+  "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet/exceptionhandlers.html"
+ ],
+ "springdi": [
+  "官方文档",
+  "Spring Framework · 依赖注入",
+  "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html"
+ ],
+ "springscope": [
+  "官方文档",
+  "Spring Framework · Bean 作用域",
+  "https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html"
+ ],
+ "springproxy": [
+  "官方文档",
+  "Spring Framework · 声明式事务代理",
+  "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html"
+ ],
+ "springprop": [
+  "官方文档",
+  "Spring Framework · 事务传播",
+  "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/tx-propagation.html"
+ ],
+ "springroll": [
+  "官方文档",
+  "Spring Framework · 事务回滚",
+  "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/rolling-back.html"
+ ],
+ "httpsem": [
+  "官方文档",
+  "IETF · RFC 9110 · HTTP 语义",
+  "https://www.rfc-editor.org/rfc/rfc9110.html"
+ ],
+ "problems": [
+  "官方文档",
+  "IETF · RFC 9457 · HTTP API 问题详情",
+  "https://www.rfc-editor.org/rfc/rfc9457.html"
+ ],
+ "oauth": [
+  "官方文档",
+  "IETF · RFC 6749 · OAuth 2.0",
+  "https://www.rfc-editor.org/rfc/rfc6749.html"
+ ],
+ "limit429": [
+  "官方文档",
+  "IETF · RFC 6585 · 请求频率限制",
+  "https://www.rfc-editor.org/rfc/rfc6585.html"
+ ],
+ "oidc": [
+  "官方文档",
+  "OpenID Foundation · OpenID Connect Core 1.0",
+  "https://openid.net/specs/openid-connect-core-1_0.html"
+ ],
+ "openapi": [
+  "官方文档",
+  "OpenAPI · 接口描述规范",
+  "https://spec.openapis.org/oas/v3.1.1.html"
+ ],
+ "apipage": [
+  "官方文档",
+  "Google · AIP-158 分页",
+  "https://google.aip.dev/158"
+ ],
+ "apicompat": [
+  "官方文档",
+  "Google · AIP-180 兼容性",
+  "https://google.aip.dev/180"
+ ],
+ "sqlsession": [
+  "官方文档",
+  "SQLAlchemy 2.0 · Session 的并发与生命周期",
+  "https://docs.sqlalchemy.org/en/20/orm/session_basics.html"
+ ],
+ "sqltxn": [
+  "官方文档",
+  "SQLAlchemy 2.0 · 事务与保存点",
+  "https://docs.sqlalchemy.org/en/20/orm/session_transaction.html"
+ ],
+ "breaker": [
+  "官方文档",
+  "Microsoft Azure · 断路器模式",
+  "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+ ],
+ "fastres": [
+  "官方文档",
+  "FastAPI · 响应模型",
+  "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/response-model.md"
+ ],
+ "fastreq": [
+  "官方文档",
+  "FastAPI · 请求体与参数",
+  "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/body.md"
+ ],
+ "fasterr": [
+  "官方文档",
+  "FastAPI · 错误处理",
+  "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/handling-errors.md"
+ ],
+ "sqlpool": [
+  "官方文档",
+  "SQLAlchemy 2.0 · 连接池",
+  "https://docs.sqlalchemy.org/en/20/core/pooling.html"
+ ],
+ "sqlmap": [
+  "官方文档",
+  "SQLAlchemy 2.0 · ORM 映射",
+  "https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html"
+ ],
+ "sqlquery": [
+  "官方文档",
+  "SQLAlchemy 2.0 · 关联加载策略",
+  "https://docs.sqlalchemy.org/en/20/orm/queryguide/relationships.html"
+ ],
+ "sqlcreate": [
+  "官方文档",
+  "SQLAlchemy 2.0 · MetaData 与表结构",
+  "https://docs.sqlalchemy.org/en/20/core/metadata.html"
+ ],
+ "alembic": [
+  "官方文档",
+  "Alembic · 迁移环境与修订",
+  "https://alembic.sqlalchemy.org/en/latest/tutorial.html"
+ ],
+ "alembicauto": [
+  "官方文档",
+  "Alembic · 自动生成变更",
+  "https://alembic.sqlalchemy.org/en/latest/autogenerate.html"
+ ],
+ "alembicdata": [
+  "官方文档",
+  "Alembic · 数据迁移",
+  "https://alembic.sqlalchemy.org/en/latest/cookbook.html"
+ ],
+ "alembicbranch": [
+  "官方文档",
+  "Alembic · 多分支与合并",
+  "https://alembic.sqlalchemy.org/en/latest/branches.html"
+ ],
+ "mytree": [
+  "官方文档",
+  "MySQL 8.4 · 聚簇索引与二级索引",
+  "https://dev.mysql.com/doc/refman/8.4/en/innodb-index-types.html"
+ ],
+ "mykey": [
+  "官方文档",
+  "MySQL 8.4 · 复合索引",
+  "https://dev.mysql.com/doc/refman/8.4/en/multiple-column-indexes.html"
+ ],
+ "myiso": [
+  "官方文档",
+  "MySQL 8.4 · InnoDB 隔离级别",
+  "https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html"
+ ],
+ "mylock": [
+  "官方文档",
+  "MySQL 8.4 · InnoDB 锁",
+  "https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html"
+ ],
+ "myundo": [
+  "官方文档",
+  "MySQL 8.4 · Undo 日志",
+  "https://dev.mysql.com/doc/refman/8.4/en/innodb-undo-logs.html"
+ ],
+ "myredo": [
+  "官方文档",
+  "MySQL 8.4 · Redo 日志",
+  "https://dev.mysql.com/doc/refman/8.4/en/innodb-redo-log.html"
+ ],
+ "mybin": [
+  "官方文档",
+  "MySQL 8.4 · 二进制日志与时间点恢复",
+  "https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery-binlog.html"
+ ],
+ "myplan": [
+  "官方文档",
+  "MySQL 8.4 · EXPLAIN",
+  "https://dev.mysql.com/doc/refman/8.4/en/explain.html"
+ ],
+ "pgiso": [
+  "官方文档",
+  "PostgreSQL · 事务隔离",
+  "https://www.postgresql.org/docs/current/transaction-iso.html"
+ ],
+ "pgvac": [
+  "官方文档",
+  "PostgreSQL · VACUUM 与统计信息",
+  "https://www.postgresql.org/docs/current/routine-vacuuming.html"
+ ],
+ "pgwal": [
+  "官方文档",
+  "PostgreSQL · WAL 原理",
+  "https://www.postgresql.org/docs/current/wal-intro.html"
+ ],
+ "pgrestore": [
+  "官方文档",
+  "PostgreSQL · 连续归档与时间点恢复",
+  "https://www.postgresql.org/docs/current/continuous-archiving.html"
+ ],
+ "pgschema": [
+  "官方文档",
+  "PostgreSQL · 约束和引用完整性",
+  "https://www.postgresql.org/docs/current/ddl-constraints.html"
+ ],
+ "pgexplain": [
+  "官方文档",
+  "PostgreSQL · 读取执行计划",
+  "https://www.postgresql.org/docs/current/using-explain.html"
+ ],
+ "pgindex": [
+  "官方文档",
+  "PostgreSQL · 仅索引扫描与覆盖索引",
+  "https://www.postgresql.org/docs/current/indexes-index-only-scans.html"
+ ],
+ "pgtypes": [
+  "官方文档",
+  "PostgreSQL · 索引类型",
+  "https://www.postgresql.org/docs/current/indexes-types.html"
+ ],
+ "pgpartial": [
+  "官方文档",
+  "PostgreSQL · 部分索引",
+  "https://www.postgresql.org/docs/current/indexes-partial.html"
+ ],
+ "redispipe": [
+  "官方文档",
+  "Redis · Pipelining",
+  "https://raw.githubusercontent.com/redis/docs/main/content/develop/using-commands/pipelining.md"
+ ],
+ "redistx": [
+  "官方文档",
+  "Redis · 事务与 WATCH",
+  "https://raw.githubusercontent.com/redis/docs/main/content/develop/using-commands/transactions.md"
+ ],
+ "redisexp": [
+  "官方文档",
+  "Redis · EXPIRE",
+  "https://raw.githubusercontent.com/redis/docs/main/content/commands/expire.md"
+ ],
+ "redisevict": [
+  "官方文档",
+  "Redis 7.4 · maxmemory-policy 配置说明",
+  "https://raw.githubusercontent.com/redis/redis/7.4/redis.conf"
+ ],
+ "redisdisk": [
+  "官方文档",
+  "Redis · RDB 与 AOF",
+  "https://raw.githubusercontent.com/redis/docs/main/content/operate/oss_and_stack/management/persistence.md"
+ ],
+ "redisrep": [
+  "官方文档",
+  "Redis · 复制与故障切换",
+  "https://raw.githubusercontent.com/redis/docs/main/content/operate/oss_and_stack/management/replication.md"
+ ],
+ "redisdata": [
+  "官方文档",
+  "Redis · 数据类型",
+  "https://raw.githubusercontent.com/redis/docs/main/content/develop/data-types/_index.md"
+ ],
+ "mvfields": [
+  "官方文档",
+  "Milvus · 集合与字段",
+  "https://milvus.io/docs/schema.md"
+ ],
+ "mvvisible": [
+  "官方文档",
+  "Milvus · 一致性级别",
+  "https://milvus.io/docs/consistency.md"
+ ],
+ "mvfilter": [
+  "官方文档",
+  "Milvus · 过滤检索",
+  "https://milvus.io/docs/filtered-search.md"
+ ],
+ "mvload": [
+  "官方文档",
+  "Milvus · 加载与释放集合",
+  "https://milvus.io/docs/load-and-release.md"
+ ],
+ "mvpk": [
+  "官方文档",
+  "Milvus · 主键与 AutoID",
+  "https://milvus.io/docs/primary-field.md"
+ ],
+ "objversion": [
+  "官方文档",
+  "Amazon S3 · 对象版本控制",
+  "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html"
+ ],
+ "objmulti": [
+  "官方文档",
+  "Amazon S3 · 分段上传",
+  "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html"
+ ],
+ "objlink": [
+  "官方文档",
+  "Amazon S3 · 预签名 URL",
+  "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+ ],
+ "objlife": [
+  "官方文档",
+  "Amazon S3 · 生命周期规则",
+  "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html"
+ ],
+ "objkey": [
+  "官方文档",
+  "Amazon S3 · 对象键",
+  "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html"
+ ],
+ "mqroute": [
+  "官方资料",
+  "RabbitMQ · Exchanges",
+  "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/main/docs/exchanges.md"
+ ],
+ "mqqueue": [
+  "官方资料",
+  "RabbitMQ · Queues",
+  "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/main/docs/queues.md"
+ ],
+ "mqdlx": [
+  "官方资料",
+  "RabbitMQ · Dead Letter Exchanges",
+  "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/main/docs/dlx.md"
+ ],
+ "mqrel": [
+  "官方资料",
+  "RabbitMQ · Reliability Guide",
+  "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/main/docs/reliability.md"
+ ],
+ "overload": [
+  "官方资料",
+  "Google SRE · Addressing Cascading Failures",
+  "https://sre.google/sre-book/addressing-cascading-failures/"
+ ],
+ "backoff": [
+  "官方资料",
+  "AWS · Timeouts, retries, and backoff with jitter",
+  "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+ ],
+ "tpc": [
+  "官方资料",
+  "PostgreSQL · Two-Phase Transactions",
+  "https://www.postgresql.org/docs/current/two-phase.html"
+ ],
+ "txcommit": [
+  "论文",
+  "Gray 与 Lamport · Consensus on Transaction Commit",
+  "https://www.microsoft.com/en-us/research/publication/consensus-on-transaction-commit/"
+ ],
+ "saga": [
+  "官方资料",
+  "AWS · Saga orchestration",
+  "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-orchestration.html"
+ ],
+ "etcd": [
+  "官方资料",
+  "etcd · API guarantees",
+  "https://etcd.io/docs/v3.6/learning/api_guarantees/"
+ ],
+ "consensus": [
+  "论文",
+  "Ongaro 与 Ousterhout · In Search of an Understandable Consensus Algorithm",
+  "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+ ],
+ "cron": [
+  "官方资料",
+  "Kubernetes · CronJob",
+  "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/"
+ ],
+ "pglock": [
+  "官方资料",
+  "PostgreSQL · SELECT",
+  "https://www.postgresql.org/docs/current/sql-select.html"
+ ],
+ "dbcons": [
+  "官方资料",
+  "Azure Cosmos DB · Consistency levels",
+  "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels"
+ ],
+ "httprfc": [
+  "官方资料",
+  "IETF · RFC 9110 §9.2.2 Idempotent Methods",
+  "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2"
+ ],
+ "caplaw": [
+  "论文",
+  "Gilbert 与 Lynch · Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services",
+  "https://doi.org/10.1145/564585.564601"
+ ],
+ "attn": [
+  "论文",
+  "Vaswani 等 · Attention Is All You Need",
+  "https://arxiv.org/abs/1706.03762"
+ ],
+ "fewshot": [
+  "论文",
+  "Brown 等 · Language Models are Few-Shot Learners",
+  "https://arxiv.org/abs/2005.14165"
+ ],
+ "lost": [
+  "论文",
+  "Liu 等 · Lost in the Middle",
+  "https://arxiv.org/abs/2307.03172"
+ ],
+ "instruct": [
+  "论文",
+  "Ouyang 等 · Training language models to follow instructions with human feedback",
+  "https://arxiv.org/abs/2203.02155"
+ ],
+ "dpo": [
+  "论文",
+  "Rafailov 等 · Direct Preference Optimization",
+  "https://arxiv.org/abs/2305.18290"
+ ],
+ "lora": [
+  "论文",
+  "Hu 等 · LoRA",
+  "https://arxiv.org/abs/2106.09685"
+ ],
+ "mteb": [
+  "论文",
+  "Muennighoff 等 · MTEB",
+  "https://arxiv.org/abs/2210.07316"
+ ],
+ "cmteb": [
+  "论文",
+  "Xiao 等 · C-Pack",
+  "https://arxiv.org/abs/2309.07597"
+ ],
+ "beir": [
+  "论文",
+  "Thakur 等 · BEIR",
+  "https://arxiv.org/abs/2104.08663"
+ ],
+ "sbert": [
+  "论文",
+  "Reimers 与 Gurevych · Sentence-BERT",
+  "https://arxiv.org/abs/1908.10084"
+ ],
+ "bpe": [
+  "论文",
+  "Sennrich 等 · Neural Machine Translation of Rare Words with Subword Units",
+  "https://arxiv.org/abs/1508.07909"
+ ],
+ "rope": [
+  "论文",
+  "Su 等 · RoFormer",
+  "https://arxiv.org/abs/2104.09864"
+ ],
+ "grammar": [
+  "论文",
+  "Geng 等 · Grammar-Constrained Decoding",
+  "https://arxiv.org/abs/2305.13971"
+ ],
+ "reason": [
+  "论文",
+  "Snell 等 · Scaling LLM Test-Time Compute Optimally",
+  "https://arxiv.org/abs/2408.03314"
+ ],
+ "kv": [
+  "论文",
+  "Kwon 等 · Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "https://arxiv.org/abs/2309.06180"
+ ],
+ "generation": [
+  "官方文档",
+  "Hugging Face Transformers · 文本生成参数与采样",
+  "https://huggingface.co/docs/transformers/v4.49.0/en/main_classes/text_generation"
+ ],
+ "trunc": [
+  "官方文档",
+  "Hugging Face Transformers · 填充与截断策略",
+  "https://huggingface.co/docs/transformers/v4.49.0/en/pad_truncation"
+ ],
+ "template": [
+  "官方文档",
+  "Hugging Face Transformers · 对话模板",
+  "https://huggingface.co/docs/transformers/en/chat_templating"
+ ],
+ "cache": [
+  "官方文档",
+  "Hugging Face Transformers · KV 缓存",
+  "https://huggingface.co/docs/transformers/en/cache_explanation"
+ ],
+ "clm": [
+  "官方文档",
+  "Hugging Face Transformers · 因果语言建模",
+  "https://huggingface.co/docs/transformers/v4.49.0/en/tasks/language_modeling"
+ ],
+ "toolchat": [
+  "官方文档",
+  "Hugging Face Transformers · 工具调用模板",
+  "https://huggingface.co/docs/transformers/en/chat_extras"
+ ],
+ "judge": [
+  "论文",
+  "Zheng 等 · Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "https://arxiv.org/abs/2306.05685"
+ ],
+ "tau": [
+  "论文",
+  "Yao 等 · τ-bench · 环境终态与重复试验",
+  "https://arxiv.org/abs/2406.12045"
+ ],
+ "heval": [
+  "论文",
+  "Chen 等 · Evaluating Large Language Models Trained on Code",
+  "https://arxiv.org/abs/2107.03374"
+ ],
+ "mast": [
+  "论文",
+  "Cemri 等 · Why Do Multi-Agent LLM Systems Fail?",
+  "https://arxiv.org/abs/2503.13657"
+ ],
+ "bootstrap": [
+  "官方文档",
+  "SciPy · bootstrap 配对重采样与置信区间",
+  "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html"
+ ],
+ "ab": [
+  "技术资料",
+  "Microsoft Research · Patterns of Trustworthy Experimentation: Pre-Experiment Stage",
+  "https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/"
+ ],
+ "rag": [
+  "论文",
+  "Lewis 等 · Retrieval-Augmented Generation",
+  "https://arxiv.org/abs/2005.11401"
+ ],
+ "hyde": [
+  "论文",
+  "Gao 等 · HyDE",
+  "https://arxiv.org/abs/2212.10496"
+ ],
+ "raft": [
+  "论文",
+  "Zhang 等 · RAFT",
+  "https://arxiv.org/abs/2403.10131"
+ ],
+ "selfrag": [
+  "论文",
+  "Asai 等 · Self-RAG",
+  "https://arxiv.org/abs/2310.11511"
+ ],
+ "crag": [
+  "论文",
+  "Yan 等 · Corrective RAG",
+  "https://arxiv.org/abs/2401.15884"
+ ],
+ "late": [
+  "论文",
+  "Günther 等 · Late Chunking",
+  "https://arxiv.org/abs/2409.04701"
+ ],
+ "graphrag": [
+  "论文",
+  "Edge 等 · GraphRAG",
+  "https://arxiv.org/abs/2404.16130"
+ ],
+ "raptor": [
+  "论文",
+  "Sarthi 等 · RAPTOR",
+  "https://arxiv.org/abs/2401.18059"
+ ],
+ "colpali": [
+  "论文",
+  "Faysse 等 · ColPali",
+  "https://arxiv.org/abs/2407.01449"
+ ],
+ "colbert": [
+  "论文",
+  "Khattab 与 Zaharia · ColBERT",
+  "https://arxiv.org/abs/2004.12832"
+ ],
+ "faiss": [
+  "官方资料",
+  "Faiss · Indexes",
+  "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes"
+ ],
+ "rrf": [
+  "官方资料",
+  "Elasticsearch · Reciprocal rank fusion",
+  "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion"
+ ],
+ "irmeasures": [
+  "官方资料",
+  "ir-measures · 检索评测工具",
+  "https://github.com/terrierteam/ir_measures"
+ ],
+ "interrupt": [
+  "官方资料",
+  "LangGraph · Interrupts",
+  "https://docs.langchain.com/oss/python/langgraph/interrupts"
+ ],
+ "human": [
+  "官方资料",
+  "LangChain · Human-in-the-loop",
+  "https://docs.langchain.com/oss/python/langchain/human-in-the-loop"
+ ],
+ "outbox": [
+  "官方资料",
+  "AWS · Transactional outbox pattern",
+  "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html"
+ ],
+ "ack": [
+  "官方资料",
+  "RabbitMQ · Consumer Acknowledgements and Publisher Confirms",
+  "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/main/docs/confirms.md"
+ ],
+ "idem": [
+  "官方资料",
+  "AWS · Making retries safe with idempotent APIs",
+  "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+ ],
+ "fence": [
+  "官方资料",
+  "Hazelcast · FencedLock 接口文档",
+  "https://raw.githubusercontent.com/hazelcast/hazelcast/master/hazelcast/src/main/java/com/hazelcast/cp/lock/FencedLock.java"
+ ],
+ "limits": [
+  "官方资料",
+  "Docker · Resource constraints",
+  "https://docs.docker.com/engine/containers/resource_constraints/"
+ ],
+ "trace": [
+  "官方资料",
+  "OpenTelemetry · Traces",
+  "https://opentelemetry.io/docs/concepts/signals/traces/"
+ ],
+ "metrics": [
+  "官方资料",
+  "OpenTelemetry · Metrics",
+  "https://opentelemetry.io/docs/concepts/signals/metrics/"
+ ],
+ "sse": [
+  "技术规范",
+  "WHATWG HTML · Server-sent events",
+  "https://html.spec.whatwg.org/multipage/server-sent-events.html"
+ ],
+ "patterns": [
+  "官方资料",
+  "LangGraph · Workflows and agents",
+  "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+ ],
+ "react": [
+  "论文",
+  "Yao 等 · ReAct: Synergizing Reasoning and Acting in Language Models",
+  "https://arxiv.org/abs/2210.03629"
+ ],
+ "multi": [
+  "官方资料",
+  "LangChain · Multi-agent",
+  "https://docs.langchain.com/oss/python/langchain/multi-agent"
+ ],
+ "context": [
+  "官方资料",
+  "LangChain · Context engineering in agents",
+  "https://docs.langchain.com/oss/python/langchain/context-engineering"
+ ],
+ "memory": [
+  "官方资料",
+  "LangGraph · Memory overview",
+  "https://docs.langchain.com/oss/python/concepts/memory"
+ ],
+ "skills": [
+  "官方资料",
+  "Agent Skills · Specification",
+  "https://agentskills.io/specification"
+ ],
+ "mcp": [
+  "官方资料",
+  "Model Context Protocol · Architecture overview",
+  "https://modelcontextprotocol.io/docs/learn/architecture"
+ ],
+ "state": [
+  "官方资料",
+  "LangGraph · Persistence",
+  "https://docs.langchain.com/oss/python/langgraph/persistence"
+ ],
+ "skstart": [
+  "官方文档",
+  "scikit-learn · Getting Started",
+  "https://scikit-learn.org/stable/getting_started.html"
+ ],
+ "skleak": [
+  "官方文档",
+  "scikit-learn · Common pitfalls and recommended practices",
+  "https://scikit-learn.org/stable/common_pitfalls.html"
+ ],
+ "skcv": [
+  "官方文档",
+  "scikit-learn · Cross-validation",
+  "https://scikit-learn.org/stable/modules/cross_validation.html"
+ ],
+ "tnet": [
+  "官方文档",
+  "PyTorch · Build the Neural Network",
+  "https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html"
+ ],
+ "tgrad": [
+  "官方文档",
+  "PyTorch · Automatic Differentiation with torch.autograd",
+  "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html"
+ ],
+ "topt": [
+  "官方文档",
+  "PyTorch · Optimizing Model Parameters",
+  "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html"
+ ],
+ "ner": [
+  "官方文档",
+  "Hugging Face Transformers · Token classification",
+  "https://huggingface.co/docs/transformers/en/tasks/token_classification"
+ ],
+ "rlkey": [
+  "技术资料",
+  "OpenAI Spinning Up · Key Concepts in RL",
+  "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+ ],
+ "rlpg": [
+  "技术资料",
+  "OpenAI Spinning Up · Intro to Policy Optimization",
+  "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+ ],
+ "sfttrain": [
+  "官方文档",
+  "Hugging Face TRL · SFT Trainer",
+  "https://huggingface.co/docs/trl/en/sft_trainer"
+ ],
+ "vprefix": [
+  "官方文档",
+  "vLLM · Automatic Prefix Caching",
+  "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/"
+ ],
+ "vbench": [
+  "官方文档",
+  "vLLM · Benchmark CLI 与延迟指标",
+  "https://docs.vllm.ai/en/latest/benchmarking/cli/#understanding-the-latency-metrics"
+ ],
+ "sgpaper": [
+  "论文",
+  "Zheng 等 · SGLang: Efficient Execution of Structured Language Model Programs",
+  "https://arxiv.org/abs/2312.07104"
+ ],
+ "sgproject": [
+  "官方资料",
+  "SGLang · 项目与运行时",
+  "https://github.com/sgl-project/sglang"
+ ],
+ "orca": [
+  "论文",
+  "Yu 等 · Orca · 迭代级调度",
+  "https://www.usenix.org/conference/osdi22/presentation/yu"
+ ],
+ "vsched": [
+  "源码",
+  "vLLM v0.10.2 · V1 Scheduler.schedule",
+  "https://github.com/vllm-project/vllm/blob/v0.10.2/vllm/v1/core/sched/scheduler.py"
+ ],
+ "vconfig": [
+  "官方文档",
+  "vLLM · SchedulerConfig",
+  "https://docs.vllm.ai/en/stable/api/vllm/config/scheduler/"
+ ],
+ "vopt": [
+  "官方文档",
+  "vLLM · Preemption 与 Chunked Prefill",
+  "https://docs.vllm.ai/en/stable/configuration/optimization/"
+ ],
+ "parnas": [
+  "论文",
+  "Parnas · On the Criteria To Be Used in Decomposing Systems into Modules",
+  "https://doi.org/10.1145/361598.361623"
+ ],
+ "ports": [
+  "原著",
+  "Alistair Cockburn · Hexagonal Architecture",
+  "https://alistair.cockburn.us/hexagonal-architecture/"
+ ],
+ "gof": [
+  "原著",
+  "Gamma 等 · Design Patterns",
+  "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610"
+ ],
+ "speckit": [
+  "官方资料",
+  "GitHub Spec Kit · Spec-Driven Development",
+  "https://github.com/github/spec-kit/blob/main/spec-driven.md"
+ ],
+ "adrnote": [
+  "原著",
+  "Michael Nygard · Documenting Architecture Decisions",
+  "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+ ],
+ "tddbook": [
+  "原著",
+  "Kent Beck · Test Driven Development by Example",
+  "https://www.informit.com/store/test-driven-development-by-example-9780321146533"
+ ],
+ "reviewbook": [
+  "技术著作",
+  "Software Engineering at Google · Code Review",
+  "https://abseil.io/resources/swe-book/html/ch09.html"
+ ],
+ "unitbook": [
+  "技术著作",
+  "Software Engineering at Google · Unit Testing",
+  "https://abseil.io/resources/swe-book/html/ch12.html"
+ ],
+ "doubles": [
+  "技术著作",
+  "Software Engineering at Google · Test Doubles",
+  "https://abseil.io/resources/swe-book/html/ch13.html"
+ ],
+ "largebook": [
+  "技术著作",
+  "Software Engineering at Google · Larger Testing",
+  "https://abseil.io/resources/swe-book/html/ch14.html"
+ ],
+ "aicoding": [
+  "官方资料",
+  "GitHub · Best practices for Copilot coding agent",
+  "https://docs.github.com/en/copilot/tutorials/coding-agent/get-the-best-results"
+ ],
+ "systemd": [
+  "官方文档",
+  "systemd.service · 启动与停止语义",
+  "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html"
+ ],
+ "unit": [
+  "官方文档",
+  "systemd.unit · 依赖与启动顺序",
+  "https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html"
+ ],
+ "cgroup": [
+  "内核文档",
+  "Linux · Control Group v2",
+  "https://docs.kernel.org/admin-guide/cgroup-v2.html"
+ ],
+ "dockerbase": [
+  "官方文档",
+  "Docker · Docker overview",
+  "https://docs.docker.com/get-started/docker-overview/"
+ ],
+ "volumes": [
+  "官方文档",
+  "Docker · Volumes",
+  "https://docs.docker.com/engine/storage/volumes/"
+ ],
+ "composeorder": [
+  "官方文档",
+  "Docker Compose · Control startup and shutdown order",
+  "https://docs.docker.com/compose/how-tos/startup-order/"
+ ],
+ "ci": [
+  "官方资料",
+  "GitLab · CI/CD",
+  "https://docs.gitlab.com/ci/"
+ ],
+ "releases": [
+  "技术著作",
+  "Google SRE · Release Engineering",
+  "https://sre.google/sre-book/release-engineering/"
+ ],
+ "canary": [
+  "技术著作",
+  "Google SRE Workbook · Canarying Releases",
+  "https://sre.google/workbook/canarying-releases/"
+ ],
+ "monitor": [
+  "技术著作",
+  "Google SRE · Monitoring Distributed Systems",
+  "https://sre.google/sre-book/monitoring-distributed-systems/"
+ ],
+ "slos": [
+  "技术著作",
+  "Google SRE Workbook · Implementing SLOs",
+  "https://sre.google/workbook/implementing-slos/"
+ ],
+ "burn": [
+  "技术著作",
+  "Google SRE Workbook · Alerting on SLOs",
+  "https://sre.google/workbook/alerting-on-slos/"
+ ],
+ "incident": [
+  "技术著作",
+  "Google SRE · Managing Incidents",
+  "https://sre.google/sre-book/managing-incidents/"
+ ],
+ "postmortem": [
+  "技术著作",
+  "Google SRE · Postmortem Culture",
+  "https://sre.google/sre-book/postmortem-culture/"
+ ],
+ "little": [
+  "论文",
+  "Little · A Proof for the Queuing Formula L = λW",
+  "https://doi.org/10.1287/opre.9.3.383"
+ ],
+ "unitcost": [
+  "官方资料",
+  "FinOps Foundation · Unit Economics",
+  "https://www.finops.org/framework/capabilities/unit-economics/"
+ ],
+ "journal": [
+  "官方文档",
+  "systemd · journalctl 日志筛选",
+  "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html"
+ ],
+ "dstage": [
+  "官方文档",
+  "Docker · Multi-stage builds",
+  "https://docs.docker.com/build/building/multi-stage/"
+ ],
+ "dcache": [
+  "官方文档",
+  "Docker · Build cache invalidation",
+  "https://docs.docker.com/build/cache/invalidation/"
+ ],
+ "dnetwork": [
+  "官方文档",
+  "Docker · Networking in Compose",
+  "https://docs.docker.com/compose/how-tos/networking/"
+ ],
+ "kconfig": [
+  "官方文档",
+  "Kubernetes · ConfigMaps",
+  "https://kubernetes.io/docs/concepts/configuration/configmap/"
+ ],
+ "kdeploy": [
+  "官方文档",
+  "Kubernetes · Deployments",
+  "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+ ],
+ "kpod": [
+  "官方文档",
+  "Kubernetes · Pod Lifecycle",
+  "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+ ],
+ "kservice": [
+  "官方文档",
+  "Kubernetes · Service",
+  "https://kubernetes.io/docs/concepts/services-networking/service/"
+ ],
+ "kprobe": [
+  "官方文档",
+  "Kubernetes · Liveness, Readiness, and Startup Probes",
+  "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+ ],
+ "khpa": [
+  "官方文档",
+  "Kubernetes · Horizontal Pod Autoscaling",
+  "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+ ],
+ "promlabel": [
+  "官方文档",
+  "Prometheus · Instrumentation",
+  "https://prometheus.io/docs/practices/instrumentation/"
+ ],
+ "promquery": [
+  "官方文档",
+  "Prometheus · Query functions",
+  "https://prometheus.io/docs/prometheus/latest/querying/functions/"
+ ],
+ "promhist": [
+  "官方文档",
+  "Prometheus · Histograms and summaries",
+  "https://prometheus.io/docs/practices/histograms/"
+ ],
+ "finalloc": [
+  "官方文档",
+  "FinOps Foundation · Allocation",
+  "https://www.finops.org/framework/capabilities/allocation/"
+ ],
+ "maAuto": [
+  "论文",
+  "Wu 等 · AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "https://arxiv.org/abs/2308.08155"
+ ],
+ "maReact": [
+  "论文",
+  "Yao 等 · ReAct: Synergizing Reasoning and Acting in Language Models",
+  "https://arxiv.org/abs/2210.03629"
+ ],
+ "maScale": [
+  "论文",
+  "Kim 等 · Towards a Science of Scaling Agent Systems",
+  "https://arxiv.org/abs/2512.08296"
+ ],
+ "maCrew": [
+  "官方文档",
+  "CrewAI · Processes",
+  "https://docs.crewai.com/en/concepts/processes"
+ ],
+ "maHandoff": [
+  "官方文档",
+  "LangChain · Handoffs",
+  "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs"
+ ],
+ "maAnthropic": [
+  "官方资料",
+  "Anthropic · How we built our multi-agent research system",
+  "https://www.anthropic.com/engineering/multi-agent-research-system"
+ ],
+ "maFuture": [
+  "官方文档",
+  "Python · concurrent.futures",
+  "https://docs.python.org/3/library/concurrent.futures.html"
+ ],
+ "maLock": [
+  "官方文档",
+  "Python · threading 锁、可重入锁与事件",
+  "https://docs.python.org/3/library/threading.html"
+ ],
+ "sbFire": [
+  "论文",
+  "Agache 等 · Firecracker: Lightweight Virtualization for Serverless Applications，NSDI 2020",
+  "https://www.usenix.org/conference/nsdi20/presentation/agache"
+ ],
+ "sbVm": [
+  "官方资料",
+  "gVisor · Architecture Guide",
+  "https://gvisor.dev/docs/architecture_guide/intro/"
+ ],
+ "sbProc": [
+  "官方文档",
+  "Python 3.12 · subprocess — Subprocess management",
+  "https://docs.python.org/3.12/library/subprocess.html"
+ ],
+ "sbOS": [
+  "官方文档",
+  "Python 3.12 · os — Process management",
+  "https://docs.python.org/3.12/library/os.html"
+ ],
+ "sbRlim": [
+  "官方文档",
+  "Python 3.12 · resource — Resource usage information",
+  "https://docs.python.org/3.12/library/resource.html"
+ ],
+ "sbCli": [
+  "官方文档",
+  "Python 3.12 · Command line and environment",
+  "https://docs.python.org/3.12/using/cmdline.html"
+ ],
+ "sbNet": [
+  "官方文档",
+  "Docker Compose · Networks / internal",
+  "https://docs.docker.com/reference/compose-file/networks/#internal"
+ ],
+ "sbCfg": [
+  "官方文档",
+  "Docker Compose · Services",
+  "https://docs.docker.com/reference/compose-file/services/"
+ ],
+ "sbB64": [
+  "技术规范",
+  "IETF RFC 4648 §4 · Base 64 Encoding",
+  "https://www.rfc-editor.org/rfc/rfc4648.html#section-4"
+ ],
+ "sbHttp": [
+  "官方文档",
+  "HTTPX · Timeouts",
+  "https://www.python-httpx.org/advanced/timeouts/"
+ ],
+ "sbTmp": [
+  "官方文档",
+  "Docker · tmpfs mounts",
+  "https://docs.docker.com/engine/storage/tmpfs/"
+ ],
+ "mvText": [
+  "官方文档",
+  "Milvus · Full Text Search",
+  "https://milvus.io/docs/full-text-search.md"
+ ],
+ "mvBm": [
+  "官方文档",
+  "Milvus · BM25 Function",
+  "https://milvus.io/docs/bm25-function.md"
+ ],
+ "rgDpr": [
+  "论文",
+  "Karpukhin 等 · Dense Passage Retrieval for Open-Domain Question Answering，EMNLP 2020",
+  "https://aclanthology.org/2020.emnlp-main.550/"
+ ],
+ "rgAlce": [
+  "论文",
+  "Gao 等 · Enabling Large Language Models to Generate Text with Citations，EMNLP 2023",
+  "https://aclanthology.org/2023.emnlp-main.398/"
+ ],
+ "rgLc": [
+  "官方文档",
+  "LangChain · ParentDocumentRetriever",
+  "https://reference.langchain.com/python/langchain-classic/retrievers/parent_document_retriever/ParentDocumentRetriever"
+ ],
+ "rgLi": [
+  "官方文档",
+  "LlamaIndex · Auto Merging Retriever",
+  "https://developers.llamaindex.ai/python/framework/integrations/retrievers/auto_merging_retriever/"
+ ],
+ "graphApi": [
+  "官方文档",
+  "LangGraph · Graph API overview",
+  "https://docs.langchain.com/oss/python/langgraph/graph-api"
+ ],
+ "pyDict": [
+  "官方文档",
+  "Python · TypedDict",
+  "https://docs.python.org/3/library/typing.html#typing.TypedDict"
+ ],
+ "sqlAgent": [
+  "官方文档",
+  "LangChain · Build a SQL agent",
+  "https://docs.langchain.com/oss/python/langchain/sql-agent"
+ ],
+ "lgRestore": [
+  "官方文档",
+  "LangGraph · Persistence",
+  "https://docs.langchain.com/oss/python/langgraph/persistence"
+ ],
+ "lfOpen": [
+  "官方文档",
+  "Langfuse · OpenAI 集成",
+  "https://langfuse.com/integrations/model-providers/openai-py"
+ ],
+ "lfGraph": [
+  "官方文档",
+  "Langfuse · LangChain 集成",
+  "https://langfuse.com/integrations/frameworks/langchain"
+ ],
+ "memExtract": [
+  "官方文档",
+  "Mem0 · Add Memory",
+  "https://docs.mem0.ai/core-concepts/memory-operations/add"
+ ],
+ "faissLearn": [
+  "官方文档",
+  "Faiss · FAQ / k-means 与量化",
+  "https://github.com/facebookresearch/faiss/wiki/FAQ"
+ ],
+ "stepBack": [
+  "论文",
+  "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
+  "https://arxiv.org/abs/2310.06117"
+ ],
+ "rgSurvey": [
+  "论文",
+  "Gao 等 · Retrieval-Augmented Generation for Large Language Models: A Survey",
+  "https://arxiv.org/abs/2312.10997"
+ ],
+ "hnswParam": [
+  "官方资料",
+  "hnswlib · Algorithm parameters",
+  "https://github.com/nmslib/hnswlib/blob/master/ALGO_PARAMS.md"
+ ],
+ "rankPair": [
+  "论文",
+  "Qin 等 · Pairwise Ranking Prompting",
+  "https://arxiv.org/abs/2306.17563"
+ ]
+}

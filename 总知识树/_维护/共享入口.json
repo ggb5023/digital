@@ -1,0 +1,192 @@
+{
+ "Agent/跨领域选读": [
+  "cs-future"
+ ],
+ "数据库与存储/跨领域选读": [
+  "backend-deps",
+  "backend-transaction",
+  "rag-ann",
+  "rag-storage"
+ ],
+ "前端工程/HTTP 请求": [
+  "backend-schema",
+  "backend-problem",
+  "dist-http"
+ ],
+ "前端工程/SSE 与流式交互": [
+  "stream"
+ ],
+ "网络与应用安全/身份认证": [
+  "backend-identity"
+ ],
+ "网络与应用安全/权限模型": [
+  "backend-policy",
+  "authorization"
+ ],
+ "网络与应用安全/Agent 安全治理": [
+  "llm-prompt",
+  "authorization",
+  "sandbox",
+  "sb-boundary",
+  "sb-proof"
+ ],
+ "网络与应用安全/审计与合规": [
+  "observability"
+ ],
+ "网络与应用安全/数据安全": [
+  "rag-access"
+ ],
+ "部署与运维/跨领域选读": [
+  "backend-breaker",
+  "backend-backfill",
+  "dist-pressure",
+  "budget",
+  "sb-env",
+  "sb-resource",
+  "observability",
+  "rag-publish",
+  "rag-ops",
+  "infra-bench"
+ ],
+ "后端工程/跨领域选读": [
+  "db-iso",
+  "db-pipeline",
+  "backend-load",
+  "backend-pool",
+  "backend-session",
+  "backend-sql",
+  "backend-alembic",
+  "backend-backfill",
+  "dist-http",
+  "dist-2pc",
+  "dist-retry",
+  "runtime",
+  "authorization",
+  "delivery",
+  "stream",
+  "rag-access"
+ ],
+ "深度学习/跨领域选读": [
+  "llm-attention",
+  "llm-next",
+  "llm-vectors"
+ ],
+ "自然语言处理 NLP/跨领域选读": [
+  "llm-next",
+  "llm-token",
+  "llm-vectors",
+  "llm-decode",
+  "rag-embedding",
+  "rag-encoders"
+ ],
+ "微调/跨领域选读": [
+  "llm-template",
+  "llm-align",
+  "llm-training",
+  "rag-training",
+  "rag-raft"
+ ],
+ "强化学习/跨领域选读": [
+  "llm-align"
+ ],
+ "AI Infra · AI 基础设施/跨领域选读": [
+  "llm-cache"
+ ],
+ "Harness Engineering/跨领域选读": [
+  "loop",
+  "stopping",
+  "state",
+  "calling",
+  "tool-contract"
+ ],
+ "大语言模型/跨领域选读": [
+  "context",
+  "compression",
+  "calling",
+  "rag-embedding",
+  "rag-encoders",
+  "rag-training",
+  "rag-raft"
+ ],
+ "RAG/跨领域选读": [
+  "context"
+ ],
+ "分布式系统/跨领域选读": [
+  "wait",
+  "checkpoint",
+  "reconcile"
+ ],
+ "计算机基础/跨领域选读": [
+  "sb-process",
+  "sb-resource"
+ ],
+ "软件工程/跨领域选读": [
+  "regression",
+  "eval-gate"
+ ],
+ "机器学习/跨领域选读": [
+  "rag-labels",
+  "eval-data",
+  "eval-paired"
+ ],
+ "Agent/评测与优化": [
+  "eval-design",
+  "eval-trace",
+  "eval-repeat",
+  "eval-state",
+  "eval-mast",
+  "eval-bad",
+  "eval-judge",
+  "eval-gate",
+  "ma-measure"
+ ],
+ "AI 评测与优化/Agent Eval": [
+  "tool-contract",
+  "ma-measure"
+ ],
+ "AI 评测与优化/RAG Eval": [
+  "rag-labels",
+  "rag-agreement",
+  "rag-metrics",
+  "rag-quality",
+  "rag-assertions",
+  "rag-diagnosis"
+ ],
+ "AI 评测与优化/回归验证": [
+  "regression"
+ ],
+ "RAG/检索与回答评估": [
+  "eval-funnel",
+  "eval-ablation",
+  "eval-paired"
+ ],
+ "Harness Engineering/运行回放与回归": [
+  "eval-gate",
+  "eval-online",
+  "se-tests"
+ ],
+ "大语言模型/推理与解码": [
+  "infra-vllm",
+  "infra-sglang",
+  "infra-batching"
+ ],
+ "分布式系统/幂等性": [
+  "idempotency"
+ ],
+ "分布式系统/Lease ／ Fencing": [
+  "lease"
+ ],
+ "分布式系统/消息队列": [
+  "delivery"
+ ],
+ "数据库与存储/PostgreSQL": [
+  "db-iso",
+  "db-logs",
+  "db-plan"
+ ],
+ "数据库与存储/MySQL": [
+  "db-iso",
+  "db-logs",
+  "db-plan"
+ ]
+}

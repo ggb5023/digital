@@ -1,0 +1,1264 @@
+[
+ {
+  "article": "state",
+  "title": "扇出时怎样控制分支输入",
+  "raw": [
+   "shared-Mult-agent:ba4029ad8c2e54c0464e386def4a8e3d",
+   "shared-Mult-agent:237ca9840fe8b9734c960029721c649b",
+   "shared-Mult-agent:2b3c4e22f3beabbcad0feebe4d55ac74",
+   "shared-Mult-agent:29b06e4a78a3abc84b089be804498fbc"
+  ]
+ },
+ {
+  "article": "checkpoint",
+  "title": "LangGraph 如何选取恢复位置",
+  "raw": [
+   "shared-Mult-agent:29fd316374c4aab5dc57215b383b0c1c",
+   "shared-Mult-agent:5da6cbc0f2fc1d207ab2a26be2615703",
+   "shared-Mult-agent:bc979e6e41aa276c46a004447f5bd9fa",
+   "shared-Mult-agent:de5d10d09b311e8889e30f3295fdda87",
+   "shared-Mult-agent:a8da0c34c9afd37ce17a8bf2d68a42ca",
+   "shared-Mult-agent:84ea16c72557d8add5bb4be863785583",
+   "shared-Mult-agent:f38f15e2ff42d5b267bbbf5704455b8d",
+   "shared-Mult-agent:031c7d66d8e06fa0d679589b130a1a5a"
+  ]
+ },
+ {
+  "article": "observability",
+  "title": "Langfuse：两种采集位置",
+  "raw": [
+   "shared-Mult-agent:6700d1b49296d6a1477698dcac895030",
+   "shared-Mult-agent:8d05a063d548d2cca26a043339c545ce",
+   "shared-Mult-agent:1da7fa9d377a3378a788358cc8e7148c",
+   "shared-Mult-agent:b765ffb35722ed6c4dd2e2745c2fb222",
+   "shared-Mult-agent:1a0390900bc583d198504b302842d365",
+   "shared-Mult-agent:9a5832a27a364b4bb1d5ae824d76a4ea"
+  ]
+ },
+ {
+  "article": "memory",
+  "title": "先抽取事实还是保留原文",
+  "raw": [
+   "shared-Mult-agent:e227563e3652bf1890458eacaa40c45c",
+   "shared-Mult-agent:4602b4944ef9a194134edeceaff0ecef",
+   "shared-Mult-agent:199727392782282b7d6a943c13d3cf1b",
+   "shared-Mult-agent:49b0e548c5b9a266823f5a4e5134b00b",
+   "shared-Mult-agent:8a5a3778d5d011e549f7da5a113dd783",
+   "shared-Mult-agent:ffebbea2ca78c84bbf161de244dd1717",
+   "shared-Mult-agent:e89dd42f2c640fd1fd4dd428df83b745"
+  ]
+ },
+ {
+  "article": "memory-write",
+  "title": "缓存竞争和事实冲突分开处理",
+  "raw": [
+   "shared-Mult-agent:c272c4017673399d3ca982a54648bed5",
+   "shared-Mult-agent:a0a0ce09aa7b341d3b69167e8baef55c",
+   "shared-Mult-agent:234e485c62d94e15c160d439ac6cf224",
+   "shared-Mult-agent:096db57baf153fecc48a173308b777e6",
+   "shared-Mult-agent:67e046b0f20ce759c7a1c81cd6b8b435",
+   "shared-Mult-agent:e088dcb0450998797694584af0046bc7",
+   "shared-Mult-agent:0bd44a84ce48a2108d862dfb7b00f535",
+   "shared-Mult-agent:421ea1b9e5454a668c820fe7a9792f00",
+   "shared-Mult-agent:ead1c1409bfb36527537497621150483",
+   "shared-Mult-agent:2b40f19fa056660c3368beb318daae6d",
+   "shared-Mult-agent:324ca8efaf92ab4d2a1702392e64eebc",
+   "shared-Mult-agent:a90913aad977afbb3f1510812c98e04d",
+   "shared-Mult-agent:ba40b3ad1e9237fcb8fc187c1c7ba19a",
+   "shared-Mult-agent:bad77f8bc6ce8c34e7e33b3675fd383a",
+   "shared-Mult-agent:1cf83a39dd84fe7142234c3406add3ea",
+   "shared-Mult-agent:0215cbd79b8bd1b2a30dece9b3804bf3",
+   "shared-Mult-agent:705d8b2f6a6860e28168d326d9bcddcf"
+  ]
+ },
+ {
+  "article": "runtime",
+  "title": "Model Gateway：切换模型前后要验证什么",
+  "raw": [
+   "pdf:harness.gateway",
+   "shared-Mult-agent:c8ffb56a80091be82f0b9da63a193365"
+  ]
+ },
+ {
+  "article": "rag-query",
+  "title": "Step-back：抽象问题与原始条件",
+  "raw": [
+   "shared-RAG1:29b88e0574d68166d5dc3b5d30b4659f",
+   "shared-RAG1:cacf3380575e4ae01f9e5625baab19ec",
+   "shared-RAG1:fa41a1808241bccba77935e7d8a5d087",
+   "shared-RAG1:3dcd478bbe1d3778a076775a29b63d39",
+   "shared-RAG1:5084135938fba24ef07155a5d481d34c",
+   "shared-RAG1:115c5ddfc629272446d357939f782f0e",
+   "shared-RAG1:d1b1537db0dfe0a6fdf8a6b96f8c39b5",
+   "shared-RAG1:b57141648fbc50dfd0eacf556fdfa930",
+   "shared-RAG1:a1065f5b98599689413004f621956441",
+   "shared-RAG1:84cd11d412ac50424176eb9b2a04b486",
+   "shared-RAG1:4cd87710f9630459603e69b5895345de",
+   "shared-RAG1:30ff9d7d139a992034e6b296721e6c77"
+  ]
+ },
+ {
+  "article": "rag-ann",
+  "title": "IVF 与 PQ 分别在训练什么",
+  "raw": [
+   "shared-RAG1:80e31a46d7ac72e16d2659ab0833e73b",
+   "shared-RAG1:065042c6df546c720714da8bedf9129c",
+   "shared-RAG1:13d98c27503a68589442d07e1757c26d",
+   "shared-RAG1:75af97bbc05aff06b2f6be0ddf786294",
+   "shared-RAG1:75d61625da80c9c66637503e401cdde6",
+   "shared-RAG1:656f35b380c07364a777963074e2d560"
+  ]
+ },
+ {
+  "article": "rag-agreement",
+  "title": "结构化查询要保留参考 SQL 吗",
+  "raw": [
+   "shared-RAG1:3621fb94f5e74b456d1fbb26104b0a4c",
+   "shared-RAG1:f5c0d50f5cd23418314e7110dbc1ef7a"
+  ]
+ },
+ {
+  "article": "rag-embedding",
+  "title": "TF-IDF 的两个统计范围",
+  "raw": [
+   "shared-RAG1:c36538c1610e6a49ed532e98f0205810",
+   "shared-RAG1:ce49a59750f31060c9b39f627c2daeaf"
+  ]
+ },
+ {
+  "article": "rag-fusion",
+  "title": "融合前的分数与去重边界",
+  "raw": [
+   "shared-RAG1:b79f2107bcc99083382f7fd9d16915c8",
+   "shared-RAG1:994cef1974519f5c9b650e35e3e9ae75",
+   "shared-RAG1:2469031d97014764e9615227e6eecaed",
+   "shared-RAG1:8582c907c4451e2a953b5346fce8ecd7",
+   "shared-RAG1:a9d485b5a75c0d4d338c998b6acbf519",
+   "shared-RAG1:b72a4e70b575e22ffde30594f78f50bc",
+   "shared-RAG1:e5cc14bb61b24802d84942edd5534e9b"
+  ]
+ },
+ {
+  "article": "rag-evidence",
+  "title": "证据预算和顺序分别怎样验证",
+  "raw": [
+   "shared-RAG1:853de27db7a3c3051ede00349f9ca176",
+   "shared-RAG1:aab6436ef6c2e21b35d537986628bcef",
+   "shared-RAG1:667b6bc799456aaad8834ed28f1b0499",
+   "shared-RAG1:2244a6eed2e84e51a444ec0f18286f40",
+   "shared-RAG1:8ba754444e2ccfd11a76c74fbdc67efb",
+   "shared-RAG1:809c0fd1c28aebad0e2731c10583f7e4",
+   "shared-RAG1:5c51664c20901ed2588ae10f1bbf21cc",
+   "shared-RAG1:8d50f0eea332bf6c0ab945ba57804d50",
+   "shared-RAG1:cd8c40fee170bc452861d38a71c25cc0",
+   "shared-RAG1:b15be4f64a9286e655ab3a9fa2efdad3",
+   "shared-RAG1:c07aaa643fac3b2d52406ba19ae62582",
+   "shared-RAG1:2a5d7d97c02758c2160bb1bfc3e5c41b",
+   "shared-RAG1:7335da7557a604f878e55e7274ecd97b",
+   "shared-RAG1:d0ee2e7f333d36e4daf580428b0c4a6d"
+  ]
+ },
+ {
+  "article": "eval-trace",
+  "title": "从找到证据到真正使用",
+  "raw": [
+   "shared-Mult-agent:bb7c500363f86bcfea822e57ae89e18e",
+   "shared-Mult-agent:fb787a4f1635535d2b35cb9def8d08a3",
+   "shared-Mult-agent:2ace4746a53030a7317f5fddd9e41103",
+   "shared-Mult-agent:d5c2d27fb80d17c12cbf4c16ab89677c",
+   "shared-Mult-agent:66762d04d5be0f0573df4db08ba12410",
+   "shared-Mult-agent:ad3bc36dd3b38bc8d09cbcc39721527f",
+   "shared-Mult-agent:7167e6f5632eac3b4d74f7f40f7aacfb",
+   "shared-Mult-agent:a1b83501533b9ca80e5dc7022fa722ab",
+   "shared-Mult-agent:aa3164ff5c24b467b644a01aedb6b250",
+   "shared-Mult-agent:e40ecd8c55681f6c676f0b98ee5908d0",
+   "shared-Mult-agent:3ea4efeb467f9cf49cfdd9c841756d20",
+   "shared-Mult-agent:700b0a38120f77d4d779a7e0578ed1e0",
+   "shared-Mult-agent:4335f24932798418cc092cbc36931fa3",
+   "shared-Mult-agent:68af30071585d652ec6f5681ee1f6a5f",
+   "shared-Mult-agent:4edaa9e0fab912c0c15adf4fde7f7bbd"
+  ]
+ },
+ {
+  "article": "rag-adaptive",
+  "title": "Agentic RAG 把哪一步交给模型",
+  "raw": [
+   "shared-RAG1:83bd79662b44ebeb94cb5db0beedc2d7",
+   "shared-RAG1:dc07ae4ce12ac8df0cb61804b9a6e49c"
+  ]
+ },
+ {
+  "article": "eval-repeat",
+  "title": "先量噪声，再比较两种做法",
+  "raw": [
+   "shared-Mult-agent:516bd010f1d89fa391aecf386739ddcb",
+   "shared-Mult-agent:d62da8259d68297c513e00c3bddc548d"
+  ]
+ },
+ {
+  "article": "eval-online",
+  "title": "从反馈到可维护的 FAQ",
+  "raw": [
+   "shared-RAG1:9599d908971531d4f5d5afefd326eb5b",
+   "shared-RAG1:7cca4f7b0eed1cabf745563be8db72f0",
+   "shared-RAG1:d7703579daf6236534419809e7c0ac56"
+  ]
+ },
+ {
+  "article": "rag-augment",
+  "title": "RAPTOR：摘要树的两种读取方式",
+  "raw": [
+   "shared-RAG1:a4c5ac03a9f18e845d2fdd0071746b88",
+   "shared-RAG1:35347d829cf2b5474f424ff2508cbdf1",
+   "shared-RAG1:54f9e23428bf259cf5cefd0bb6f43281",
+   "shared-RAG1:0485f6c03e890ddbf1178203ffc22faf",
+   "shared-RAG1:17a90905e388f11626fe6cf7af7f0cc1",
+   "shared-RAG1:c187144e0b0ccad7021bf511ee2fd604",
+   "shared-RAG1:85a8663aef190aeefb59f606b8b835b9",
+   "shared-RAG1:ca0fc1171d456913fa97ed3370c9884d",
+   "shared-RAG1:3990e2060d9f6232bc12104789fcec6f",
+   "shared-RAG1:de03597c214b3018f35e43595bac3ec9",
+   "shared-RAG1:57af508428131ad741bf7bbfb6a8c510",
+   "shared-RAG1:cff8eed6423f86c69b8156a44c6a6812",
+   "shared-RAG1:ef935e2faaec6bea63676d079f62cb90"
+  ]
+ },
+ {
+  "article": "ma-control",
+  "title": "辩论、黑板与投标如何收尾",
+  "raw": [
+   "shared-Mult-agent:e14e2752de9ff4d6ba4c0bc09f9fd7d2",
+   "shared-Mult-agent:d56e8f7a33ee0a52a80bfe8dcebd1cf3",
+   "shared-Mult-agent:ad0284e497dad11803ffb6c8c5cd4e81",
+   "shared-Mult-agent:2c508f05b8c8dfbb68bcde9347540098",
+   "shared-Mult-agent:40860887b7d1f32f07d8de40e3394663",
+   "shared-Mult-agent:f2e7b2774d50b8313573802fdbdbdb70"
+  ]
+ },
+ {
+  "article": "rag-depth",
+  "title": "分数断点与空结果的判读",
+  "raw": [
+   "shared-RAG1:fad2dd2c65363fc6f7d7c324e4593a6d",
+   "shared-RAG1:ff30e5c77b763e62a7b48f4abd06513f",
+   "shared-RAG1:a21caf12cdd50c2416eb63798261e451",
+   "shared-RAG1:9da9d768900a318c52f3ef17ef6f27a7",
+   "shared-RAG1:8783ab7e8f4b6cadc6efb61bff5f3926",
+   "shared-RAG1:d39f043937fc5d1a9738c8269427c4d1",
+   "shared-RAG1:aa2d8cf9691af6b2ddba808fba8830c6",
+   "shared-RAG1:72d5f4aff656802e594c7554cb973115",
+   "shared-RAG1:b593976a55ec399ff6223d87ba571fa2"
+  ]
+ },
+ {
+  "article": "ma-contract",
+  "title": "按问题还是按交付物分工",
+  "raw": [
+   "shared-Mult-agent:cc1131e90fce65d982377e4a735e23c7",
+   "shared-Mult-agent:888386423c8d352b4cb538ccc3748282",
+   "shared-Mult-agent:14c6ba0a37d633a0ab791e15b6c5d6dc",
+   "shared-Mult-agent:2e7d9cffec0a16fa921904bc7b1b51e4",
+   "shared-Mult-agent:f1b974bc6af6aaa0ab08a9cff2f8f017",
+   "shared-Mult-agent:820f7106b5757b5859a386843b06a1c9",
+   "shared-Mult-agent:2670a61f047292f7bd76cdb2c3369642",
+   "shared-Mult-agent:41444278fc069884a1f63d6ec4cb1a00",
+   "shared-Mult-agent:cd466d8762b4d0ce13735cfde3b40179",
+   "shared-Mult-agent:33e3ec4fff5a92b55010f8b4c9dbaf88",
+   "shared-Mult-agent:3a3d96329104060718e9624e076006f4",
+   "shared-Mult-agent:f1d14dd616b80315541cd72bb1d59c5c",
+   "shared-Mult-agent:85dd751199bfd27d934875044a8eded0"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "state",
+  "title": "同一任务的记录与角色视图",
+  "raw": [
+   "shared-Mult-agent:ce8a14137844938fcae75c3a2b3ab71f",
+   "shared-Mult-agent:f87060601a151a099d80fef300b1fa42",
+   "shared-Mult-agent:6d0f36796ffd094576a04053db10b456",
+   "shared-Mult-agent:ff61baf02dfe802af2ea21fd00e9da63",
+   "shared-Mult-agent:abfe83b55fb0f0a750da9c76c19e9560",
+   "shared-Mult-agent:a90aa93625f74d4b1899b3cb3fb34ec9",
+   "shared-Mult-agent:57440fec4a48caf780131c61b08dbeab",
+   "shared-Mult-agent:ed0176a502287cc67241b271084ed565",
+   "shared-Mult-agent:e10685622db05b67da0f3d63cd945bae",
+   "shared-Mult-agent:e15a9da1f8d482622a58bc77f3ecb284",
+   "shared-Mult-agent:0a906ad9aa94c4b92415d594c9f7704b",
+   "shared-Mult-agent:6c56331dce84bf6823f97a260249b238",
+   "shared-Mult-agent:ba7067820e23299334d6cffb14e5a20c",
+   "shared-Mult-agent:b731e0c7d05ae7dd5b5a90bc401a08f7",
+   "shared-Mult-agent:ff58910d9aec923a548a7d75c472fc33",
+   "shared-Mult-agent:564b4132df1996c52069427c5ff738c8"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-choice",
+  "title": "拆分前的可执行性检查",
+  "raw": [
+   "shared-Mult-agent:13506821b3e5dc8d17507342368ef8b1",
+   "shared-Mult-agent:6517cb83939a5b58fb227323dbb9b29f",
+   "shared-Mult-agent:1e62f92f8376c24ee42f8f9c6d7c7a6d",
+   "shared-Mult-agent:bb7e9893f1b0271e1004288f4269ee6c",
+   "shared-Mult-agent:428c95e1c2a9ba5240bed84afd31bdbb",
+   "shared-Mult-agent:aa2375d428d0422717291927d806a691"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "calling",
+  "title": "让上一次结果能成为下一次输入",
+  "raw": [
+   "shared-Mult-agent:96536ce095a13dc903453849e600756b",
+   "shared-Mult-agent:fdc42493d590cac0f092d21678cb2787",
+   "shared-Mult-agent:0c2d26dad51d5b209e74019343c767db",
+   "shared-Mult-agent:9b19bae96f63f4df260f833523e8e9d0",
+   "shared-Mult-agent:c9d037c5cec0de85cf3446c7de97f56c",
+   "shared-Mult-agent:791229a8ad6d7280a80b5d153bd77030"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "stopping",
+  "title": "失败处理与降级记录",
+  "raw": [
+   "shared-Mult-agent:f3ba6664277d26cac7f46b665dd53429",
+   "shared-Mult-agent:70673d88104e4a3432131969925bdcaf",
+   "shared-Mult-agent:26eff974272956eb03de04397cc62fdf",
+   "shared-Mult-agent:85e08fe81871a08ca8c6839a487e3ad9",
+   "shared-Mult-agent:b27742bd346e76dae1a83a2a57940be1",
+   "shared-Mult-agent:bd0f83fa6baf6c41c24f0220525661ec",
+   "shared-Mult-agent:bf9d79e629c1670de1d451b468284a6c",
+   "shared-Mult-agent:7208ba07671ffea1a37f3f51e311d61d"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "tool-contract",
+  "title": "用错误码确定下一步",
+  "raw": [
+   "shared-Mult-agent:03e8eb271f4586bd92c52916a8556272",
+   "shared-Mult-agent:3c58deb541b68a1fb1b5d379d7f7f3a0",
+   "shared-Mult-agent:6d151beb53a834a81ee25ef4d90da677",
+   "shared-Mult-agent:3e49c376bbba438f256df3bb23fd796c",
+   "shared-Mult-agent:69106c0988c0727753b8da84ee12daa7",
+   "shared-Mult-agent:445062fa3d51c1f0fc61fdcd436a4657",
+   "shared-Mult-agent:5d7fcf74924094e0ec4cb590036c011f",
+   "shared-Mult-agent:572b3a52d7b9069294d0221ea03d5ca2",
+   "shared-Mult-agent:ee5db77c9aac779e2ce74911cdcbf483",
+   "shared-Mult-agent:d4691a4c3d619e0073b4d080f430cee3",
+   "shared-Mult-agent:6fbef6493cbd25db64c2ec9f2590bc24",
+   "shared-Mult-agent:3772372b8c24aaff7878edcab3da30d0"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "state",
+  "title": "按依赖和反馈选择编排方式",
+  "raw": [
+   "shared-Mult-agent:f804181e7b23d810e01485a9dace718a",
+   "shared-Mult-agent:5dbc450783368326a51b2f8e2cf6572d",
+   "shared-Mult-agent:1cc2388930d6881578f8a3591d98e05c",
+   "shared-Mult-agent:6e12c5c7636593f718f96d8bb8a5041d",
+   "shared-Mult-agent:831abe3d5d6b726a63c4ce0a8b56046b",
+   "shared-Mult-agent:aef13fd4648528a1c293827cf688d3fe",
+   "shared-Mult-agent:4a9c572b39594b9e8671de7a91cb6e6e",
+   "shared-Mult-agent:13a31392cf5d92284cac060238cb4917"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "memory-write",
+  "title": "跨角色共享与三层评估",
+  "raw": [
+   "shared-Mult-agent:bf8819c2b9b6f6d43b2f23c5872a7052",
+   "shared-Mult-agent:096db57baf153fecc48a173308b777e6",
+   "shared-Mult-agent:67e046b0f20ce759c7a1c81cd6b8b435",
+   "shared-Mult-agent:0a3ba46e9f148923a92862b340f74c06",
+   "shared-Mult-agent:e31b05c64643228cbcab6c2db035d023",
+   "shared-Mult-agent:c996e4b9b3e76cf2a7c9f6378816fdf1",
+   "shared-Mult-agent:7de89a982fdb1bb851f8a0905255ed83",
+   "shared-Mult-agent:a57cd67eecedd91ba70cf6deee9e2691",
+   "shared-Mult-agent:dd4764ca7c7e70db39f77fd249ebc436",
+   "shared-Mult-agent:659b07b7143bfe2fa43af07774a56f19",
+   "shared-Mult-agent:cd087a56e813aaf97e2da7f18c094802",
+   "shared-Mult-agent:ec6b4e643d8f24a0b816169e0dbe9ec1",
+   "shared-Mult-agent:221b52c3641f63e90cdc5e79f8af0ec2",
+   "shared-RAG1:9ea23ede555cf3460e59984e9c16e1b5",
+   "shared-RAG1:7ca75bfca8f26368095e22dfcd050f93"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "memory-write",
+  "title": "会话续期与结果复用",
+  "raw": [
+   "shared-Mult-agent:c272c4017673399d3ca982a54648bed5",
+   "shared-Mult-agent:a0a0ce09aa7b341d3b69167e8baef55c",
+   "shared-Mult-agent:234e485c62d94e15c160d439ac6cf224",
+   "shared-Mult-agent:e088dcb0450998797694584af0046bc7",
+   "shared-Mult-agent:0bd44a84ce48a2108d862dfb7b00f535"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-control",
+  "title": "各类编排的终止信号",
+  "raw": [
+   "shared-Mult-agent:5eba9f383da6edcf1e5fca0ac2ed8d2c",
+   "shared-Mult-agent:8eecf527cd382c992ea06c4907cf3fd7",
+   "shared-Mult-agent:7fece7c9d4104399ee175de975026cb9",
+   "shared-Mult-agent:816a06d76406bca570aa0611337fa8f1",
+   "shared-Mult-agent:a817179bdfa3547177adf60e873d47d6",
+   "shared-Mult-agent:d1acfa9bedfe508bfe68045e48ec8bde",
+   "shared-Mult-agent:b36a639c4b3e3ef4ee1d4db07cb2ed1e",
+   "shared-Mult-agent:7403816001a2417a75a7077e4172b1bd",
+   "shared-Mult-agent:1b04618fa0e9e1786286bdc157da80d4",
+   "shared-Mult-agent:d2fd20728fd9ac7e2dcd00f26458e016",
+   "shared-Mult-agent:d2fa5f8742e0f92e77676e242eed7ca4",
+   "shared-Mult-agent:35abdc5de8e42a9817b19ef789668692",
+   "shared-Mult-agent:e581a1b9be655bd0dbfd4e2c510d04b8",
+   "shared-Mult-agent:20cbe17b60c0cd2084b5cdd8dfc4790b",
+   "shared-Mult-agent:4c247a39cdc6d2b7f76d4d00ad83db05",
+   "shared-Mult-agent:1badb586c94fb7fb59e2f400199e90a9",
+   "shared-Mult-agent:399456d6b453e85e760270f3e71fa3f7",
+   "shared-Mult-agent:a5c48b985ebc2bf1426cc4c35be06ac0",
+   "shared-Mult-agent:231cc0faa0cd312c930d0f422932b434",
+   "shared-Mult-agent:40860887b7d1f32f07d8de40e3394663",
+   "shared-Mult-agent:d986709c65c502a008edaf9aa1a31f5a",
+   "shared-Mult-agent:6aea5cbb9a85ebda5804ce98387e5a31",
+   "shared-Mult-agent:ce2969523529695a44d9e2d417fb3324",
+   "shared-Mult-agent:2a91160e08bccb547b65177967035d18",
+   "shared-Mult-agent:6fb47f87691be02a867f2bc0108d402d",
+   "shared-Mult-agent:b445e01e22ba17dad16fb3a1c8d518ce",
+   "shared-Mult-agent:78cd798e615b69b0629f92ffa1e2ec53"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-contract",
+  "title": "从交接记录生成不同读者的视图",
+  "raw": [
+   "shared-Mult-agent:c4fc48ce419a87fb5771f5dde6d5197e",
+   "shared-Mult-agent:89eeccf087bc4beed52c3092b269a75c",
+   "shared-Mult-agent:b83a9248abd94fb04bf726cdc136c080",
+   "shared-Mult-agent:faa7c49e0c3e6e85b752644d352c6427",
+   "shared-Mult-agent:58a19a71e07de6932a15760b4410d37a",
+   "shared-Mult-agent:f579ee0b034b4a85e443d47dcecd59ea",
+   "shared-Mult-agent:9e3a9be0d6edcefadb556120c039a656",
+   "shared-Mult-agent:4184b148222b85dc00a60c62d8917e57",
+   "shared-Mult-agent:da3541adbc332fccef245f905ce06f08",
+   "shared-Mult-agent:d43ad17b3e457db0cb99b043d76d6688",
+   "shared-Mult-agent:e09cc4210f877991241b73cf5056d198",
+   "shared-Mult-agent:80f63fb91ffd1f041bb43645e0ce3ff8",
+   "shared-Mult-agent:aa740b611e19be6d378d87a7a01d4cde",
+   "shared-Mult-agent:a2d62676693f7aabe3f53d4a3fbe6c0e",
+   "shared-Mult-agent:fa64a0e45952143a93fdc3925043a77b",
+   "shared-Mult-agent:f0a10580a46af46d2a1eaf0cad6d15c0",
+   "shared-Mult-agent:897df5cdf6d53bbd49a63043506f947c",
+   "shared-Mult-agent:e2167253a4a9458dce5f48e1bb7500de"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-schedule",
+  "title": "提前汇合与迟到结果",
+  "raw": [
+   "shared-Mult-agent:add3d993a98ebb157760a74943e93853",
+   "shared-Mult-agent:4a3a7fa51ad30971a06a78d285051ddb",
+   "shared-Mult-agent:aa94d569b30f045ddf37e5aae9e7bbbb",
+   "shared-Mult-agent:16aac83c3b7ef61f520ae88ff37fd675"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-results",
+  "title": "把验收条件交给代码",
+  "raw": [
+   "shared-Mult-agent:0d6ccd4263a098a0d8a33e3d5041baa6",
+   "shared-Mult-agent:8fc98c6a85f3b5d0424913abe43e3820",
+   "shared-Mult-agent:82161d1927f875105518b64b4dbe81ee",
+   "shared-Mult-agent:03f26c87c680d6851a464d54bf09eba3",
+   "shared-Mult-agent:6e4fa5ad9a7ff4a42219a944e552fc14"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "ma-measure",
+  "title": "逐题核对消融结果",
+  "raw": [
+   "shared-Mult-agent:2e694ea104b8982de297afde4eb6908f"
+  ],
+  "review": "Agent"
+ },
+ {
+  "article": "pipeline",
+  "title": "工具结果预算与截断标记",
+  "raw": [
+   "shared-Mult-agent:036885e90f9c44bf3c6cf3fc311d5f89",
+   "shared-Mult-agent:dba896120d048d9e67080bbb33b01a87",
+   "shared-Mult-agent:7c542d5e0ad80ea3b1f2cff8100d580f",
+   "shared-Mult-agent:f23f032d0348fe637a99115e12a2b16d"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "authorization",
+  "title": "把权限标签翻译成资源限制",
+  "raw": [
+   "shared-Mult-agent:f67b1cbcd97cbdca579f831a613b798e",
+   "shared-Mult-agent:17b0a15ba9824858e1a3ccdd3feebaff",
+   "shared-Mult-agent:96f76bbea36381948f938ae2ea0e4083",
+   "shared-Mult-agent:f35a65ff453173bdddb632710b0120b3",
+   "shared-Mult-agent:a888536bdc7c9196fd585c0b8f778293",
+   "shared-Mult-agent:412a214bd8dbd517ba0a679286bb2fad",
+   "shared-Mult-agent:e24267bfdc2c85ebee029a9ec5a0a2fa",
+   "shared-Mult-agent:49c8646012093de7217cc73de3b58b2c",
+   "shared-Mult-agent:9f0da11225e2a1af90ba83bd83f7b491",
+   "shared-Mult-agent:031049cfcea3351019ed36d01de6ad90",
+   "shared-Mult-agent:0434d8187b8bcd529caabc0ee40cf4c1",
+   "shared-Mult-agent:c9df356a677d38fb23cd70143ef95a17",
+   "shared-Mult-agent:02cc16910da97736712e590ffe8586c1"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "pipeline",
+  "title": "怎样定查询超时",
+  "raw": [
+   "shared-Mult-agent:b0d889312270bb46d8e38eccb4ab8814"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "sandbox",
+  "title": "按任务验收隔离边界",
+  "raw": [
+   "shared-Mult-agent:eb4770ac0d15e90070605713ed90cd33",
+   "shared-Mult-agent:2812ca9de701355589677e3b73dda2a4",
+   "shared-Mult-agent:4ca8306e9666e79faeaa13344e92513a",
+   "shared-Mult-agent:cd5aecddc2877f0cd4bc96a04a7720f6",
+   "shared-Mult-agent:6caf3f141eebf77ccfbfc33a1da0f3a5",
+   "shared-Mult-agent:d384bbe0463702ca5c53d09192fc3333",
+   "shared-Mult-agent:434a6671708c0ec73153e595c686bf76",
+   "shared-Mult-agent:c99fadae4bb190d07e083f0db07ba17c"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "regression",
+  "title": "固定轨迹能筛选哪些改动",
+  "raw": [
+   "shared-Mult-agent:e8e1e6977eacdcc1b1576574f4891c14",
+   "shared-Mult-agent:2e9b36624c562b318b18cad2c5cf8dea",
+   "shared-Mult-agent:dd9518f1e535e79ef0c08cf477b0ecf2",
+   "shared-Mult-agent:b56791f2b9bc444b2513c24cd459f217"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "checkpoint",
+  "title": "步骤快照与任务写入",
+  "raw": [
+   "shared-Mult-agent:5da6cbc0f2fc1d207ab2a26be2615703",
+   "shared-Mult-agent:a8da0c34c9afd37ce17a8bf2d68a42ca",
+   "shared-Mult-agent:84ea16c72557d8add5bb4be863785583",
+   "shared-Mult-agent:f38f15e2ff42d5b267bbbf5704455b8d",
+   "shared-Mult-agent:031c7d66d8e06fa0d679589b130a1a5a"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "observability",
+  "title": "区分执行跨度与生成记录",
+  "raw": [
+   "shared-Mult-agent:6700d1b49296d6a1477698dcac895030",
+   "shared-Mult-agent:8d05a063d548d2cca26a043339c545ce",
+   "shared-Mult-agent:1da7fa9d377a3378a788358cc8e7148c",
+   "shared-Mult-agent:9a5832a27a364b4bb1d5ae824d76a4ea"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "runtime",
+  "title": "接入、执行和持久化如何配合",
+  "raw": [
+   "shared-Mult-agent:86d37ca665a51ea1fce9e34c50ea8d72",
+   "shared-Mult-agent:6ad9dad83acc36acf0931f309b1c727a",
+   "shared-Mult-agent:33b1d6218393d5857ece5ea931772640",
+   "shared-Mult-agent:d972f6e1fa7a9b667c503bcbff4b5a44",
+   "shared-Mult-agent:1499b631ac465b7d9989b347759460d4",
+   "shared-Mult-agent:d7a47e7d1569a6dcbec05a7df989d536",
+   "shared-Mult-agent:c0e132ee2608ff1a671aab2b88e93563",
+   "shared-Mult-agent:92e48d866efe8ce308d077577d89267a",
+   "shared-Mult-agent:1f8fc72f554289105f1feefd9421ce13",
+   "shared-Mult-agent:324c2340ac5f0406440733d7c51f62c0",
+   "shared-Mult-agent:8b70a3adb2aa748d693809a47d02dfe4",
+   "shared-Mult-agent:98683745c3201a2e128716ddd1cc9c07"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "llm-cache",
+  "title": "前缀复用与工具缓存的区别",
+  "raw": [
+   "shared-Mult-agent:b01bbb05a6eaee40fb465986711564c1",
+   "shared-Mult-agent:e450cb16503e9c12dedf4303b50ddd6f",
+   "shared-Mult-agent:b7d600ab7247bb1fc1db8bef0d6ffdae"
+  ],
+  "review": "Harness"
+ },
+ {
+  "article": "rag-overview",
+  "title": "Naive、Advanced 与 Modular",
+  "raw": [
+   "shared-RAG1:5f49e7e8826a0d52c48bab8ed7e8afe0",
+   "shared-RAG1:70b152e74b9b56a29118db6276e3ed56",
+   "shared-RAG1:a897186de2e930936890dc82f5ae68f6",
+   "shared-RAG1:3d3e765ebae4aa2b5cda6cf5b7152a06",
+   "shared-RAG1:0dd18b8b82f61b05fe7aeed0ecfdbe71",
+   "shared-RAG1:da37f28b610f1d2e16e6563003544430",
+   "shared-RAG1:301d204db42498ae1b7606706593ef62"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-scope",
+  "title": "把边界写入需求说明",
+  "raw": [
+   "shared-RAG1:43fdb4fd8399a01ee0aa9f1ddd8557c0"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-objects",
+  "title": "三个平面共用哪些契约",
+  "raw": [
+   "shared-RAG1:5b21586b3d7c35acd6e9900be979de84",
+   "shared-RAG1:a4abf4bb758fac792dcf1e7cf943ddf2",
+   "shared-RAG1:7ecf115ed0874077abd08a938a14eee2",
+   "shared-RAG1:400d55bcaa03122becc9b0420d561d46",
+   "shared-RAG1:83d75ef5e99ef74d4beaf4920c838054",
+   "shared-RAG1:7191ff63b9680f0b11b1d702a21b601b",
+   "shared-RAG1:9666a3488ca774e18ef9d16aad6c7936"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-sources",
+  "title": "分别记录时间、身份与原文位置",
+  "raw": [
+   "shared-RAG1:d2a5cfdb299fd7c825ae33fe06ad8e0a",
+   "shared-RAG1:1ac277538bb357a1435f9ddf59322508",
+   "shared-RAG1:87910855e4836580a8ac0a8221d827e3",
+   "shared-RAG1:a29a25e703ed7f17ed097cba8f6c34b5",
+   "shared-RAG1:97d486e1853bede930ce02a3a819442b",
+   "shared-RAG1:e5e3f24f3c99d09608d559c60c73b3e6"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-publish",
+  "title": "内容状态和处理操作",
+  "raw": [
+   "shared-RAG1:ecd02a32c721c54454ee3e3ed6d33103",
+   "shared-RAG1:4f083ff1eb020a1345f53d1813f47574",
+   "shared-RAG1:af4b5aff70f4d2626091f1a5d6c9f515",
+   "shared-RAG1:23615f5aed64d7fb023faa3c6bac82fa"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-chunk",
+  "title": "怎样选择语义断点",
+  "raw": [
+   "shared-RAG1:433e11e07d2433f81ce4fe465ec06135",
+   "shared-RAG1:214f16ce898038c5202197dee0b20f4a",
+   "shared-RAG1:f53fc3109535cb0fec0b2da5213496e6"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-lexical",
+  "title": "词典改动怎样验证",
+  "raw": [
+   "shared-RAG1:0a43a537b470b3ddd5eaa1a3abb14584",
+   "shared-RAG1:ab4b7b37e664a6ac7d8b37f149b6e0f2",
+   "shared-RAG1:8164b8a20613141b86e5039d9da8eb0c",
+   "shared-RAG1:042fc4d4f7e1cb247e872afb8736773d"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-ann",
+  "title": "连接规模、搜索预算与分区数",
+  "raw": [
+   "shared-RAG1:49342e0ebbbad9b4ebe74e5b59f1e39d",
+   "shared-RAG1:a7e2075c2d312660e1be61ae30154601",
+   "shared-RAG1:8439142827e0af719ca5796db05ae45b",
+   "shared-RAG1:0f444dd737741615109b54e999f660e2",
+   "shared-RAG1:1c41df17ef2591ee4cea0b9d69bad117",
+   "shared-RAG1:4937ef03edb150297009f975f27cd949"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-ann",
+  "title": "磁盘索引的取舍",
+  "raw": [
+   "shared-RAG1:7d7eba7fcd7ac52109a4ea6a64a9fa0b",
+   "shared-RAG1:675f8e557cb607ce1717ab9fe1e24744"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-query",
+  "title": "规范化和实体抽取保留什么",
+  "raw": [
+   "shared-RAG1:9b4e13a17003f6c3d52cc8610df64e19",
+   "shared-RAG1:f6146fcb915e9b74daa3b880ffe8ef11",
+   "shared-RAG1:49c8cbb3d9233000278abd9d6d06f8b0",
+   "shared-RAG1:cffd590b0333a28c185a089bf65e6c6c",
+   "shared-RAG1:ecded186d0cef1ea028a9c592354bad0",
+   "shared-RAG1:ad2887bb38d2777a40935b19b0fd2247",
+   "shared-RAG1:5c55216a4afdf2242585de44404cd8a9",
+   "shared-RAG1:18582ba0600e23e1d17b96e67b863100",
+   "shared-RAG1:136a05eb80471f3f12463e136bf668b8",
+   "shared-RAG1:a2696b81c4773651c7e52ae2735ef93b",
+   "shared-RAG1:35e476983257b7694b58e17639a59803",
+   "shared-RAG1:e10010d7049493de2bc407f55f86ddf4",
+   "shared-RAG1:22469aa3dcb0d40b5edd04f24024a4ed",
+   "shared-RAG1:e73df225286b85e80b754ce87a611268",
+   "shared-RAG1:2537d117c66477993b9c233dc5038302"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-query",
+  "title": "把目标、任务和检索渠道分开",
+  "raw": [
+   "shared-RAG1:3e532bad6fff57c8dbe5036b56d87b8a",
+   "shared-RAG1:04e4287d87c5dcd55b82cd90c1139f1a",
+   "shared-RAG1:a0fc7f9057ac1b36cbaa732a4aeeb506",
+   "shared-RAG1:e8ef33ec987c5b0ddde022d4d4f9a293",
+   "shared-RAG1:b6c7547dcc54b48c90ba457e3b52c1b5",
+   "shared-RAG1:8340683864437db15742805ec9a2b8e3",
+   "shared-RAG1:43057cd02054793e3f181c34e670b0f8",
+   "shared-RAG1:32ea4baf27d572be549894e35c92d27d",
+   "shared-RAG1:056fc3507a42373ed1dd48f0e4828458",
+   "shared-RAG1:3271bfbe779ecf8303743e88399e8152",
+   "shared-RAG1:318718ee87ef648952c0b17eccb90438",
+   "shared-RAG1:2a3b5a33cd5bd548ce32ddf91279e97a",
+   "shared-RAG1:b62761f55cebd879f53d97bc18afbeba",
+   "shared-RAG1:de124859713026377402bcc275a1f7a4",
+   "shared-RAG1:56948a1d301659049b88cbf826e6c5a2",
+   "shared-RAG1:a9f4c759ae5e28700b1183e6a2069c22",
+   "shared-RAG1:f76fc79ce9d9032a9b95eb86ef5a8d52",
+   "shared-RAG1:35962d62debd9760bdda009b73726824",
+   "shared-RAG1:5577f8a77f53565ca71420fe8d1e471f",
+   "shared-RAG1:aef2019491c08e56477b023b01b7334b",
+   "shared-RAG1:e8b43704b60dc639101f54214632d610",
+   "shared-RAG1:2cdc7c9047f3202d8365661a8a0144dc",
+   "shared-RAG1:d7fd6759da9f5b87cdb44e065b100c22",
+   "shared-RAG1:9778a5d8ef7c3166b919534a3ad0ea91",
+   "shared-RAG1:6edb6e91004a6fb39324e272965b2c6f",
+   "shared-RAG1:3e6b38f5e20a4ad9e7864ccdfbd5f669",
+   "shared-RAG1:4c09cd5391c4ebb6d19eb015483c88b4",
+   "shared-RAG1:e9118ae774d0b2032e778bf149a230c4"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-query",
+  "title": "如何更新多轮查询状态",
+  "raw": [
+   "shared-RAG1:f93fa96e88928ff835b5261b1ed7dee4",
+   "shared-RAG1:1e361f5b474dc1e67bf46eba904ceda2",
+   "shared-RAG1:46830a5e040ee73809a94bf6e76fa4f4",
+   "shared-RAG1:74712fcf598bd5ef57b14bc3bdd195bb",
+   "shared-RAG1:b38362e5a8d0efa486f880a4dfabd350",
+   "shared-RAG1:d99c79127d040d0439bd81398239fc54",
+   "shared-RAG1:c17cbf872b4685aef1a490870ead596a",
+   "shared-RAG1:c420f04629d58b6589dfdf2fb4e09ca0",
+   "shared-RAG1:9424ba6b1d890d3063b73ced4b45ff7a",
+   "shared-RAG1:06e2d3b7334252698078a2f9c5c4999d",
+   "shared-RAG1:f23a4f6a960af08ad73e01ed1391b005",
+   "shared-RAG1:7b7362a7c43473fefb35beaf1384415c",
+   "shared-RAG1:d75b99dd149c6f54c433d24a66673e8a",
+   "shared-RAG1:5fb14a6ecd1010c6c07cb40440f5622b",
+   "shared-RAG1:7dc0cb494b16789abe9a17b245b41953",
+   "shared-RAG1:5b4010e7081431ff8fa4e88ee4b19396",
+   "shared-RAG1:03223db4aa62faf36b6c847812a0c948",
+   "shared-RAG1:6e3b423060ae09491acc374a9d57a645",
+   "shared-RAG1:2ba992dc0ad1da11245c0e1b4961902d"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-adaptive",
+  "title": "区分检索次数、依赖和控制信号",
+  "raw": [
+   "shared-RAG1:c05a5aef81a8e8d18df4abbbb05ee70f",
+   "shared-RAG1:9b291faa2172613d124339e919e5b248",
+   "shared-RAG1:d1d00f473168bba2e63e4aa471a1894a",
+   "shared-RAG1:b11fcf1d65460d216189cc5d5fb3a690",
+   "shared-RAG1:f24630540628e0c4b254724b194c1940",
+   "shared-RAG1:eff1cd5d3f7eaa2e6f2445b57d10cf75"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-fusion",
+  "title": "重排的输入单位与输出形式",
+  "raw": [
+   "shared-RAG1:a4603516aab733b2fdd27d3b15606bb7",
+   "shared-RAG1:ff6a7e139945070ce9f9d555abe96268",
+   "shared-RAG1:19c61db1da599cc5f6b7ca8e5d6deb9d",
+   "shared-RAG1:7bf619b31b8da67177ff17a54959e46f",
+   "shared-RAG1:08338d549fadfe3a02f6993c55656e86",
+   "shared-RAG1:6a732c56ae0584f805e91bee4c9de5ec",
+   "shared-RAG1:1cec9824e91633b35026871bed778463",
+   "shared-RAG1:8cfc20100f8652e3e1a9370a1373d58d",
+   "shared-RAG1:c93c72155d357323e33143c0d8837c1f"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-evidence",
+  "title": "从候选生成带来源的证据包",
+  "raw": [
+   "shared-RAG1:9d075442fcf6a4d5727270717fddb0c8",
+   "shared-RAG1:247784be24a64d652984194735150461",
+   "shared-RAG1:8048320cfe5b7c2dbd7768f6a2b9b2de",
+   "shared-RAG1:5a1fa57e48700d7bdf3771042d4a3069",
+   "shared-RAG1:7885cf7fcb336162e31eab5bd51dbf96",
+   "shared-RAG1:f98909406921a115e4f70c8fa6d540b7",
+   "shared-RAG1:eb072ce18bf6fe8ded8209bf956bcbf5",
+   "shared-RAG1:f5654af1754177fb9f22cdfa3dbf832c",
+   "shared-RAG1:bc1a55a776b8e9c277039239db4227ad",
+   "shared-RAG1:2a5d7d97c02758c2160bb1bfc3e5c41b",
+   "shared-RAG1:7335da7557a604f878e55e7274ecd97b",
+   "shared-RAG1:d0ee2e7f333d36e4daf580428b0c4a6d"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-parents",
+  "title": "句子窗口与结构邻居",
+  "raw": [
+   "shared-RAG1:d4631de3caddf9fe4c8aa008d40b5eb6",
+   "shared-RAG1:f47f33dc3078367da1f89c8ee93e8351",
+   "shared-RAG1:56e7691a9d72594e3917e96cbc80ccf5",
+   "shared-RAG1:44044842705e9af8c978cc7369f6b3ca",
+   "shared-RAG1:015a20a35c453419c051bcc73fb30c83",
+   "shared-RAG1:1ea17d9f1e77dd1c8c58dadf76ad3060"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-graph",
+  "title": "消歧、指代和关系落库",
+  "raw": [
+   "shared-RAG1:a9e27e20c9a29c55fcb3a0976604921c",
+   "shared-RAG1:fde581649321420a95f544311c3a860d",
+   "shared-RAG1:01553d58919556a4c2741108e057ee39",
+   "shared-RAG1:20353f9c74369d1b7c98df45fd6bc44e",
+   "shared-RAG1:5e42be963a401ee27ff82ec6f723c59f",
+   "shared-RAG1:56afaf58092abdbe1d41c9544e1ed2d3",
+   "shared-RAG1:ca2bfcfb63d380c99861d8594cef4d49",
+   "shared-RAG1:104e3e9fe6a37d55ff819584ee2da6ab",
+   "shared-RAG1:9fb643226378cd6047cbc8c96c83f2e3",
+   "shared-RAG1:150f4c3a0cad2be3d9b41b0532b8e1a8",
+   "shared-RAG1:a5b44270ff474cc2ea1c921917ce3744",
+   "shared-RAG1:700622f2009db165d6173fa220ef664b"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-graph",
+  "title": "社区报告和原始证据怎样配合",
+  "raw": [
+   "shared-RAG1:1655e90fa98820ef0465d71db530ef4c",
+   "shared-RAG1:dbbe6ad57d5304143016ed41235f40f5",
+   "shared-RAG1:dae49dd225ff599e25d5eb1b4f57e643",
+   "shared-RAG1:ce97aad6a7fdc172b2d33159c0fd5dc0",
+   "shared-RAG1:4e1ff73e6d32c6e12f5ee505febc7819",
+   "shared-RAG1:193be696d1c9673066fefccbbd421a21",
+   "shared-RAG1:c6e505c558c749adaa5bce6d81a21d16",
+   "shared-RAG1:d0a0fc5734c863f37c90be9c40151f9d",
+   "shared-RAG1:6179e64de11ad24b5d0b867f0e87cb1b",
+   "shared-RAG1:0f1038bfcd16a59d084d79ae8e816724",
+   "shared-RAG1:0a218011b1d1c99aef7771ae6bef71a4",
+   "shared-RAG1:d9d9840d872126f5a9b1a3f6e111771d",
+   "shared-RAG1:56bbb94c2a26453da059a9e02fb8e780"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-graph",
+  "title": "怎样定位错误的关系",
+  "raw": [
+   "shared-RAG1:094be03d6b3ea4ea9b3209b4f78887a6",
+   "shared-RAG1:1ac2a030427b40fd5f20a2352422b4c6",
+   "shared-RAG1:3a48a0ffdca8ae119273968492aec00b",
+   "shared-RAG1:46d151567dcbc10aaa777ba2308538d9",
+   "shared-RAG1:7b33ee619b82ae47dc702af8ef66046d",
+   "shared-RAG1:a249983e787d7f6486a5a4d4e45ec99c",
+   "shared-RAG1:6210ecbc5fe8163fd87fad3d980d1956"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-citation",
+  "title": "证据约束如何进入生成请求",
+  "raw": [
+   "shared-RAG1:65e2b96ec13667f50b5cc81598d51a24",
+   "shared-RAG1:31aed25695800145b5d1ea9f19c61925",
+   "shared-RAG1:4b30b691f1429084aac486678155c34e",
+   "shared-RAG1:d0179da4ab4f638bdf8b1f53760a7e52",
+   "shared-RAG1:793740de940572173b168783fab98d1d",
+   "shared-RAG1:a5e51fa344ed006318f8b61705207e24",
+   "shared-RAG1:344f5865241a53685d146049ebd5781c",
+   "shared-RAG1:f06f97bca9b165883f267f1de9006779",
+   "shared-RAG1:2c54a6be580b72cc27867b2b357c0679",
+   "shared-RAG1:442324b7c632ead5fa3bba2a58210959",
+   "shared-RAG1:4731c6ab1c1bc61f3b9613457f74c289",
+   "shared-RAG1:333b60e41d90ffbb7c579733642003fe",
+   "shared-RAG1:4783c75d7244e413936333766144b935",
+   "shared-RAG1:4c7f41944cf90573464f3716f79b3b9c",
+   "shared-RAG1:f5f55a62c0fb17e382aa1ea083084677",
+   "shared-RAG1:c4c4d87223e2e82a46bcf397a549b5e9",
+   "shared-RAG1:ddebd3f90195a22b0e65395d6a35a051",
+   "shared-RAG1:ae0cf4da72d7972dcda5285cb13df9e8",
+   "shared-RAG1:cd970e8d832a99e06ba954d28f7954f3",
+   "shared-RAG1:15fb71dd0606cdb22d76127c167d8d16",
+   "shared-RAG1:dc7650422391b0c4a9c30f8131a149f8",
+   "shared-RAG1:addde19c3d2f801fbc9ca134349b5495"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "llm-structure",
+  "title": "自由文本和结构化流的取舍",
+  "raw": [
+   "shared-RAG1:243a971869812fdc0999a76447954269",
+   "shared-RAG1:f4c69aa1723a666d3fe45e5c90e72fba",
+   "shared-RAG1:d36a36c7c7bab6120aec6a72c144b685",
+   "shared-RAG1:152381ad33a02a8142e706cde295a372",
+   "shared-RAG1:497ee19d4808d8aff7bf99d6444ecd4d",
+   "shared-RAG1:bf09f84f7e7b2df5c2befe4d2a783d07"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "llm-decode",
+  "title": "温度与长度限制分别影响什么",
+  "raw": [
+   "shared-RAG1:8292f0aefde8f979790f7676a646bd33",
+   "shared-RAG1:b05bec2410c40701725c824053620c9a",
+   "shared-RAG1:63f42dfbf9f1b4549e87081c2c6bb231",
+   "shared-RAG1:c054014ab71622ccb62bc89dfe189924",
+   "shared-RAG1:771ccb7905d7004a18b3956a35224cd1"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-conflict",
+  "title": "比较与联合推断",
+  "raw": [
+   "shared-RAG1:4482bdc364a77044089e14f064c35843",
+   "shared-RAG1:a3de824d705a20a4f0368c24474785dc",
+   "shared-RAG1:057708359c11872723b340332047bd86",
+   "shared-RAG1:c9774ccf6844df533e15e24462adf450"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-assertions",
+  "title": "区分缺证与越界",
+  "raw": [
+   "shared-RAG1:d295be1dce412d856986cb62f9fcc32b",
+   "shared-RAG1:1ba8a27cc3fcbece405d0638576a7520"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-storage",
+  "title": "检索索引和资料登记",
+  "raw": [
+   "shared-RAG1:71ef3b25233db1044a41c5f786faabca",
+   "shared-RAG1:952b8a4c663c5e1186d317c5669363b4",
+   "shared-RAG1:7e366d44942391daa218f9e80b34b744",
+   "shared-RAG1:f42fff19ec9ddf3565048846f4e6059a",
+   "shared-RAG1:68305d280fb2c38f891bb12afcbb400d",
+   "shared-RAG1:38747db52ee9a5036ef50118aac75f5f",
+   "shared-RAG1:3433c88cf07b9f5a265cdacd4a0b9097",
+   "shared-RAG1:08ffec4c501c1c16eb42004fb2eaf090",
+   "shared-RAG1:1377e7b103cc2bdf292d6e3e51ecd532",
+   "shared-RAG1:7758c2ceb70c4b4af76741225461ec99",
+   "shared-RAG1:d9cd74d011bda4f99074bd3c74940c91",
+   "shared-RAG1:b48d7ad867c086b41e86fbaed33cd7ca"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-storage",
+  "title": "关系遍历、临时状态与历史分析",
+  "raw": [
+   "shared-RAG1:a298516bcfac9eeaba58fbf88c47f41a",
+   "shared-RAG1:895fc77b1670c189c6a0678a91991271",
+   "shared-RAG1:eebc2621f642a01b158429e719e8c0f5",
+   "shared-RAG1:759b3d7e536d3e3a4c5357dc7eb2c49d",
+   "shared-RAG1:d48eab113bebbc17d51cfb42899b33fd",
+   "shared-RAG1:9995898ee7d050c98cc329da6688d28a",
+   "shared-RAG1:d3b73e7f80ed6c5bdceedba2adc7ea10",
+   "shared-RAG1:555d0202fbca24696a66be855cf4820b",
+   "shared-RAG1:560026269ad3816380ef774907687f88",
+   "shared-RAG1:268942b3abbfeb8d34c462cc2a976227",
+   "shared-RAG1:8eb0ba3653c6fba66681a9684494f032",
+   "shared-RAG1:d95e16c12c4277cb6d751a036c4ed026"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-ops",
+  "title": "分开验证延迟和成本",
+  "raw": [
+   "shared-RAG1:367c3dfe4f8c74644337b2d30077c697",
+   "shared-RAG1:5c592ed9d4cb5e057bb5767001226419",
+   "shared-RAG1:a9d52b92ccdd3d460d578f2feff72654",
+   "shared-RAG1:4c705f58d07d9b3b835c640ba9d921f2",
+   "shared-RAG1:a816ab8398840eeb12ea6e1fcf2c23f8",
+   "shared-RAG1:4b6950c8d23ef65eab7b8c53bdfbe823",
+   "shared-RAG1:e305f4573dd6f932b75934eea91b026a",
+   "shared-RAG1:7ce9161f314549b8fa3ec5a55aa94bb8",
+   "shared-RAG1:91e5b1afe01e1b7d6879f218cccb6de8",
+   "shared-RAG1:66967b6289f68add616e8d0e678df453",
+   "shared-RAG1:baa3153347aa1aab3eb6bf98d3cdfb5f",
+   "shared-RAG1:f8df4a3ac259582d9654cef0b8a975c9"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-access",
+  "title": "资料可见性与可信度分开检查",
+  "raw": [
+   "shared-RAG1:3ac13f601bd827c73694e442fb2d2908",
+   "shared-RAG1:853486c989a13754086000c5acec205b",
+   "shared-RAG1:9f0c28f9f5bc60efaa4af50f17f38064",
+   "shared-RAG1:47f8ed59c5fa9ffec0d11f2b9e595e04",
+   "shared-RAG1:eaf74c0b3d1e7486be5fcb3d8d3a8b56",
+   "shared-RAG1:89e53c7ecc5b2265e98a8818c8538a98",
+   "shared-RAG1:304e839be87cf499549b4ec9913c5ba1",
+   "shared-RAG1:6e999689da55d589144fecc83c2a3730",
+   "shared-RAG1:707e2b8c613be998655c912f2f5b1a8c",
+   "shared-RAG1:36945abcbcafd6f13f671a0a8231dd2a"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "observability",
+  "title": "检索服务的质量代理信号",
+  "raw": [
+   "shared-RAG1:0580370ea9370540fe7ffb4509632d13",
+   "shared-RAG1:e4d4decde881cec143d18716a3df643e",
+   "shared-RAG1:0deb73db4961874c9274ac8475240773",
+   "shared-RAG1:203f00bb80ee1f17266d11754e9f1d60",
+   "shared-RAG1:646d555613621531afb58243173e7cf7",
+   "shared-RAG1:f4cc8206d3f50130c24d1f1873d72b5d",
+   "shared-RAG1:925c050b8f8cf8a39e8016298fc5b531",
+   "shared-RAG1:260b5941b23da52045074e260672f46a",
+   "shared-RAG1:16983f0a59f334e257c6a2d96e8ed079",
+   "shared-RAG1:0e3962ff8c48b4ffa1d809f43739ff03",
+   "shared-RAG1:a217c6b195f0c7515d91acaa14e9bb96"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "backend-breaker",
+  "title": "配额在哪里生效",
+  "raw": [
+   "shared-RAG1:1262be49007f1125f697df7b5a55e0c8"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-multimodal",
+  "title": "单向量、多向量与时间定位",
+  "raw": [
+   "shared-RAG1:c53d5e23d1ba8fb755d3a9ffaf47dc1d",
+   "shared-RAG1:07b163252f0d689ec2a4badc0650a06c",
+   "shared-RAG1:dc701a810536e31c207284722876377a",
+   "shared-RAG1:2857f1f6553e441998e534a524552d2a",
+   "shared-RAG1:0f6d6e77194342de2dce261040b75d85",
+   "shared-RAG1:f2736d283b51fbaf91e52ae85987d8bb",
+   "shared-RAG1:522d42e56a41bba909ec9a97074de084",
+   "shared-RAG1:1ab11091123c04e3639daf5fdb9d93cc",
+   "shared-RAG1:927907665b4168f0f8cca5f6ab799fee",
+   "shared-RAG1:7914d68424b58d12bdf9dc9ced42cf46",
+   "shared-RAG1:ef6630691c00bc354acb11ea6df084a6",
+   "shared-RAG1:f6137f0107a1df5f91f72bef03ecc343"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "rag-multimodal",
+  "title": "分开评价转换、定位与作答",
+  "raw": [
+   "shared-RAG1:1d14f2c6b5650fb50616afcb5bd9f685",
+   "shared-RAG1:6f21be68549c76272a8c30225cd440ed",
+   "shared-RAG1:158cdbab2e6e48a9a108c098e2717ec7",
+   "shared-RAG1:ebaba90f945ea734503cd3eae6b475b1",
+   "shared-RAG1:fbaf46a1735f78fd89e3d5a24d237852",
+   "shared-RAG1:1273c3b93802d9971471951e97a9e767"
+  ],
+  "review": "RAG"
+ },
+ {
+  "article": "eval-trace",
+  "title": "调用、空结果与首次退回的分母",
+  "raw": [
+   "shared-Mult-agent:7411e10a7c09b5f25a198b11a76db435",
+   "shared-Mult-agent:bc7002a08a1b048f176385b61f4da7f4",
+   "shared-Mult-agent:aa3164ff5c24b467b644a01aedb6b250",
+   "shared-Mult-agent:e40ecd8c55681f6c676f0b98ee5908d0"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "eval-data",
+  "title": "题目、运行和分类的身份",
+  "raw": [
+   "shared-Mult-agent:a326b258ce96a0a294e02d397e8d2fa6",
+   "shared-Mult-agent:65bd89280e2bbe48f68afda0e5af6000",
+   "shared-Mult-agent:9c2483145f0f5928e1be1e05fe6b5216",
+   "shared-Mult-agent:f32d8c59815acf3c7bfa6abf40254127",
+   "shared-Mult-agent:3648283e8fbe98f5c3e0ee4141985cc8",
+   "shared-Mult-agent:20fefb5f0f4405bfee5240f1022604fd",
+   "shared-Mult-agent:0e6611b821b497bd4144e86d96751987",
+   "shared-Mult-agent:ddb6bdecf955168c0723d9eb994fc59e"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-labels",
+  "title": "问题侧的切片维度",
+  "raw": [
+   "shared-RAG1:3d91f1e362ca9c03791fbd7d5dce8ca5",
+   "shared-RAG1:32bd9720972629c1817bf0069c31b9b5",
+   "shared-RAG1:fd5103574c22678542fd63193439c0d3",
+   "shared-RAG1:2954919f04770d369232f3d945284b79",
+   "shared-RAG1:6a17a58ed7d8eb8e4db455e9b002556d",
+   "shared-RAG1:f427b1b15d50b63b98a4aca898c2d31c",
+   "shared-RAG1:c370e146fed19947f0cc5968229c1a2f",
+   "shared-RAG1:8b8b00f831e67db598bfd2daa64ce3de",
+   "shared-RAG1:1c814c593ac2dff7884c3d41b09a40c6",
+   "shared-RAG1:1cf215ddeb2b07bff5dd5e8f6d47a366",
+   "shared-RAG1:81486cbda0051f9c425446d470b6ed11",
+   "shared-RAG1:b828b52732ca9e89e943ff252b477d11",
+   "shared-RAG1:2cab8d9cf03f36eef4a59c3bbe98fbd5",
+   "shared-RAG1:5cc0972d353d9360ca9c4d6e60f77aed",
+   "shared-RAG1:7be93a986847deea11c717b147072c5e",
+   "shared-RAG1:c6b81a5531690453166b45cd1bfd0011",
+   "shared-RAG1:1a6c80b9c9a10cbdef5fad8b28360353",
+   "shared-RAG1:5d14021ad0e8f370c04491da8182abb4",
+   "shared-RAG1:fbddfde4fc150b45053ccb685e48b59c",
+   "shared-RAG1:cc2b0d3363055fdfe9cedbb7691128ad",
+   "shared-RAG1:1418e183b584aacc9cb9f8e65550308e",
+   "shared-RAG1:ec0bfdd4ecd9cd56ee934cf8f6dc7da3",
+   "shared-RAG1:8c8a3315cca0115f963f8f921bded1a7"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-labels",
+  "title": "资料侧的切片维度",
+  "raw": [
+   "shared-RAG1:0b5ab86cd016289e55836edd28912857",
+   "shared-RAG1:ad412d02b36ea3e52de6ae656192f796",
+   "shared-RAG1:cefecbaecf42a03dbed6c28924028cfb",
+   "shared-RAG1:60da0fdc430c8b2982aac353cbb5c6c3",
+   "shared-RAG1:0b8011a0220666bbfe690a7b4b6c287a",
+   "shared-RAG1:57dfa38ba7717b73018ff435468d718f",
+   "shared-RAG1:e1552f01c1c0712f3b1860f828871f16",
+   "shared-RAG1:b0221153f1d32f8f67c34d7bfdeaee9d",
+   "shared-RAG1:c61d807b3fe63148ec6a4058c9ec31f8",
+   "shared-RAG1:61997739a1b377c8da7e59b55f612434"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-parse",
+  "title": "解析指标的参照物",
+  "raw": [
+   "shared-RAG1:0e6ec1ad108fcdb6aba493f8374c2fa5",
+   "shared-RAG1:c0c2783af2e0174f58096e17574b9067",
+   "shared-RAG1:a89b3b8779cec6463ae6238d11acaffb",
+   "shared-RAG1:2ed8c46f28fc0321f126536000d8d838"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-chunk",
+  "title": "检索前怎样测证据完整率",
+  "raw": [
+   "shared-RAG1:ba3c47cf57776d721cdee79093719d30",
+   "shared-RAG1:e3884ce2a25eda5f53b4f497d35cd597"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-quality",
+  "title": "条件与澄清的评分口径",
+  "raw": [
+   "shared-RAG1:b0de30a98ac6cd8dd5d4bd1ea3046631",
+   "shared-RAG1:6317cd8a62cfceae1c3acdcc0762ab47"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-assertions",
+  "title": "引用命中与越界的统计单位",
+  "raw": [
+   "shared-RAG1:4e2afa9947bf3f9778eaf898f049a427",
+   "shared-RAG1:5fd13d1b41fa7b272adef4e91464ba69"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-diagnosis",
+  "title": "沿证据路径排查首错",
+  "raw": [
+   "shared-RAG1:1ec77e3fb718bcc3931464fbd6d53c75",
+   "shared-RAG1:e697c0559fbf60dd95a4344ba831f0de",
+   "shared-RAG1:d7d745da84bfcabf7b2e2c2d11a44444",
+   "shared-RAG1:087d288409aa70affea8f0ff6792cdc0",
+   "shared-RAG1:93b967e64741f3a1d2822f6cde3beee7",
+   "shared-RAG1:402a32b524ab27af5b2ddf5123d0765a",
+   "shared-RAG1:5506aee709fbb504061d88dee1fe1630",
+   "shared-RAG1:5724e203d75ade9bcd22105ddb5dad5d",
+   "shared-RAG1:04e8f863416c303b26af239b032f3f69",
+   "shared-RAG1:01bff37621c914152d9655b05d3fe7b6",
+   "shared-RAG1:d228e94cecd8bb171a20ec5f37ff33f2",
+   "shared-RAG1:eaf6421630f175845c982f7ff49d134e",
+   "shared-RAG1:0b57fc79011484d992aa8a0e2268cfe1",
+   "shared-RAG1:a7778bfd4b5be3529c25dc8fba60b18b",
+   "shared-RAG1:9e612fe3be2b9af3b01451473ce0ee39",
+   "shared-RAG1:f370e2754523a44426d64c70c3c959f5",
+   "shared-RAG1:2fb254456df1928177c034837e59d95c"
+  ],
+  "review": "评测"
+ },
+ {
+  "article": "rag-training",
+  "title": "从失败位置决定是否训练",
+  "raw": [
+   "shared-RAG1:6bcc53a5e1e678d08da148768efe0cdb",
+   "shared-RAG1:6d5fae3e42438bc8ab9641e56656aeca",
+   "shared-RAG1:3e272bcf44f920f0e840f86dbd728589",
+   "shared-RAG1:81b934e53b7bc27ca0017d75785e2c31"
+  ],
+  "review": "评测"
+ }
+]

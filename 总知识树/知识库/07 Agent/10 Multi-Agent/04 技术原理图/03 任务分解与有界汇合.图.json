@@ -1,0 +1,209 @@
+{
+  "title": "任务分解与有界汇合",
+  "lead": "将工作拆成带前置条件的任务。用可用配额控制提交，用交付契约判断能否接收；等待结束不等于所有线程停止。",
+  "foot": "并发上限限制同时运行的数量；总调用次数、任务深度和时间预算分别限制累计开销。三者不能互相代替。",
+  "rows": [
+    [
+      "contract",
+      "ready",
+      "submit"
+    ],
+    [
+      "limits",
+      "collect",
+      "handle"
+    ],
+    [
+      "expired",
+      "check",
+      "accepted"
+    ],
+    [
+      "summary"
+    ]
+  ],
+  "paths": [
+    [
+      "contract",
+      "ready",
+      "解析",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "ready",
+      "submit",
+      "有配额",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "submit",
+      "handle",
+      "每次调用",
+      "call",
+      true,
+      ""
+    ],
+    [
+      "handle",
+      "collect",
+      "完成通知",
+      "event",
+      true,
+      ""
+    ],
+    [
+      "collect",
+      "limits",
+      "未完成",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "limits",
+      "expired",
+      "已截止",
+      "stop",
+      true,
+      ""
+    ],
+    [
+      "collect",
+      "check",
+      "已结束",
+      "flow",
+      true,
+      ""
+    ],
+    [
+      "check",
+      "accepted",
+      "通过",
+      "read",
+      true,
+      ""
+    ],
+    [
+      "expired",
+      "summary",
+      "缺口",
+      "stop",
+      true,
+      ""
+    ],
+    [
+      "check",
+      "summary",
+      "未通过",
+      "hold",
+      true,
+      ""
+    ],
+    [
+      "accepted",
+      "summary",
+      "证据",
+      "read",
+      true,
+      ""
+    ]
+  ],
+  "styles": {
+    "contract": "core",
+    "ready": "call",
+    "submit": "call",
+    "handle": "flow",
+    "collect": "core",
+    "limits": "hold",
+    "expired": "stop",
+    "check": "flow",
+    "accepted": "read",
+    "summary": "core"
+  },
+  "nodes": {
+    "contract": {
+      "title": "声明任务",
+      "note": "输入 / 依赖 / 完成条件",
+      "brief": "定义逻辑标识、允许能力、交付结构与停止规则。",
+      "body": [
+        "任务定义描述目标，不等于已经实现调度和授权。"
+      ]
+    },
+    "ready": {
+      "title": "判定就绪",
+      "note": "依赖结果可用？",
+      "brief": "核对必要输入。缺失前置结果时等待或明确降级。",
+      "body": [
+        "固定分批与动态就绪队列不同。需要检查调度器怎样释放后继。"
+      ]
+    },
+    "submit": {
+      "title": "限额派发",
+      "note": "Executor",
+      "brief": "只在有剩余时间、次数与并发名额时提交。",
+      "body": [
+        "区分队列长度和活动工作者上限。为最后验收留出时间。"
+      ]
+    },
+    "limits": {
+      "title": "检查剩余窗口",
+      "note": "Deadline · Cancel",
+      "brief": "区分等待超时、主动取消、远端超时。",
+      "body": [
+        "单次等待超时可以继续等。全局终止后不再派新任务。"
+      ]
+    },
+    "collect": {
+      "title": "收集已结束项",
+      "note": "Wait / Join",
+      "brief": "一次等待可能拿到多个结果，也可能没有。",
+      "body": [
+        "读取完成句柄时还可能得到异常。其余任务应有明确去向。"
+      ]
+    },
+    "handle": {
+      "title": "保留尝试标识",
+      "note": "Future → Task",
+      "brief": "把每次调用绑定到逻辑任务，保留失败归属。",
+      "body": [
+        "收集时按标识而非返回先后还原任务。"
+      ]
+    },
+    "expired": {
+      "title": "停止接收",
+      "note": "Late result",
+      "brief": "尝试取消排队项，通知已运行项并检查迟到提交。",
+      "body": [
+        "停止等待本身不能强制工作线程退出。"
+      ]
+    },
+    "check": {
+      "title": "验证交付",
+      "note": "结构 · 来源 · 支持性",
+      "brief": "识别缺失结果、失败、重复尝试和无依据结论。",
+      "body": [
+        "只有能独立恢复且预算允许的失败才值得局部重试。"
+      ]
+    },
+    "accepted": {
+      "title": "保留可用证据",
+      "note": "Provenance",
+      "brief": "按来源归类，保留冲突与覆盖范围。",
+      "body": [
+        "可追溯和证据支持结论是两项检查。"
+      ]
+    },
+    "summary": {
+      "title": "决定能否交付",
+      "note": "完整 / 部分 / 不可交付",
+      "brief": "汇总有效结果与缺口；必需项缺失时阻止错误收尾。",
+      "body": [
+        "总消耗包括失败尝试；完整性与质量应分别度量。"
+      ]
+    }
+  }
+}
